@@ -55,7 +55,7 @@
   "story": {
     "text": "Tutto comincia dalla materia. Dalla sabbia nasce il vetro, dal vetro la bottiglia, l'oggetto che porta un marchio.",
     "image": "/images/story-sand.jpg",
-    "imageAlt": "Sabbia fine che scorre su una pietra chiara, accanto a frammenti di vetro grezzo"
+    "imageAlt": "Sabbia fine increspata dal vento"
   },
   "sectors": {
     "heading": "I settori che serviamo",
@@ -64,19 +64,19 @@
         "name": "Spirits",
         "description": "Bottiglie e chiusure per case di spirits e distillerie.",
         "image": "/images/sector-spirits.jpg",
-        "imageAlt": "Bottiglia di spirits in vetro trasparente chiusa con tappo in sughero, posata sulla pietra"
+        "imageAlt": "Bottiglie di rum e spirits allineate su uno scaffale retroilluminato"
       },
       {
         "name": "Vino",
         "description": "Bottiglie, tappi e capsule per cantine e case vinicole.",
         "image": "/images/sector-wine.jpg",
-        "imageAlt": "Bottiglie di vino in vetro verde adagiate su legno antico, una con capsula color bronzo"
+        "imageAlt": "Bottiglie di vino coricate in cantina, viste dal lato dei tappi in sughero"
       },
       {
         "name": "Gourmet",
         "description": "Bottiglie, vasetti e flaconi in vetro per i prodotti di alta gamma.",
         "image": "/images/sector-food.jpg",
-        "imageAlt": "Vasetti in vetro e bottiglia d'olio verde su tovaglia di lino, in luce naturale"
+        "imageAlt": "Barattolo di vetro pieno di miele, con spago al collo e miele che cola"
       }
     ]
   },

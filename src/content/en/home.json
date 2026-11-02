@@ -55,7 +55,7 @@
   "story": {
     "text": "It all begins with material. From sand comes glass, from glass the bottle, the object that carries a brand.",
     "image": "/images/story-sand.jpg",
-    "imageAlt": "Fine sand pouring onto pale stone, beside fragments of raw glass"
+    "imageAlt": "Fine sand rippled by the wind"
   },
   "sectors": {
     "heading": "Sectors we serve",
@@ -64,19 +64,19 @@
         "name": "Spirits",
         "description": "Bottles and closures for spirits houses and distilleries.",
         "image": "/images/sector-spirits.jpg",
-        "imageAlt": "Clear glass spirits bottle closed with a cork stopper, resting on stone"
+        "imageAlt": "Bottles of rum and spirits lined up on a backlit shelf"
       },
       {
         "name": "Wine",
         "description": "Bottles, corks and capsules for wineries and wine houses.",
         "image": "/images/sector-wine.jpg",
-        "imageAlt": "Green glass wine bottles lying on aged wood, one topped with a bronze capsule"
+        "imageAlt": "Wine bottles laid down in a cellar, seen from the cork end"
       },
       {
         "name": "Gourmet food",
         "description": "Glass containers for fine food and gourmet products.",
         "image": "/images/sector-food.jpg",
-        "imageAlt": "Glass jars and a green oil bottle on linen, in natural light"
+        "imageAlt": "Glass jar filled with honey, twine around the neck and honey dripping in"
       }
     ]
   },

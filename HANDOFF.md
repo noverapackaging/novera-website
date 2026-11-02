@@ -41,8 +41,18 @@ sitemap, Open Graph), pagina 404 e pagina di ringraziamento.
 **Immagini** (`public/images/`)
 - `hero-bottle.jpg` — **foto reale** della bottiglia al forno in vetreria. Vale più
   di qualsiasi immagine generata: non sostituirla senza un buon motivo.
-- Le altre otto sono immagini generate su misura nella direzione artistica del brand
-  (avorio, sabbia, eucalipto, bronzo; luce laterale morbida; macro sulla materia).
+- Le altre otto sono **foto vere da banche immagini gratuite** (licenza Unsplash e
+  Pexels: uso commerciale libero, attribuzione non obbligatoria). Hanno sostituito le
+  immagini generate con l'IA a novembre 2026. Fonti, per ritrovarle o riscaricarle:
+  - `family-glass.jpg` — Pexels 36423801 (bottiglie incandescenti in vetreria)
+  - `family-closures.jpg` — Pexels 19183843 (due bottiglie con tappi a testa legno)
+  - `family-capsules.jpg` — Unsplash photo-1554230561-b04b0394d4ef (capsule rosse)
+  - `family-decoration.jpg` — Unsplash photo-1770301410072-f6ef6dad65b2 (flacone dorato)
+  - `sector-spirits.jpg` — Unsplash photo-1777791374532-f2ac42bc6ac9 (scaffale rum)
+  - `sector-wine.jpg` — Unsplash photo-1560089168-4169937e37d5 (bottiglie in cantina)
+  - `sector-food.jpg` — Unsplash photo-1587049352851-8d4e89133924 (barattolo di miele)
+  - `story-sand.jpg` — Unsplash photo-1548759806-821febf1275c (sabbia increspata)
+- Formati: famiglie 1200×600, settori 1200×800, storia 1400×763, hero 1400×1050.
 - Logo e favicon sono gli originali dalla cartella Brand. Il file del wordmark aveva
   una `&` non codificata che rompeva l'SVG: **è corretta solo nella copia del sito**,
   non nel file originale su iCloud.
@@ -62,8 +72,10 @@ sitemap, Open Graph), pagina 404 e pagina di ringraziamento.
    siti nuovi). Finché non si configura un'alternativa, i testi si modificano
    dal codice. Tutto il contenuto sta comunque nei file JSON in `src/content/<lingua>/`,
    quindi è modificabile senza toccare i componenti.
-4. **Foto reali** al posto delle immagini generate, quando ce ne sono di produzione,
-   chiusure o prodotti finiti. Basta sostituire il file mantenendo lo stesso nome.
+4. **Foto proprie** al posto di quelle di repertorio, a partire dai **tappi**: NOVERA
+   lavora soprattutto con chiusure sintetiche (tipo Tapì, Guala Prestige) e le banche
+   immagini non ne hanno. Poi le capsule. Basta sostituire il file mantenendo lo stesso
+   nome e lo stesso formato.
 
 ---
 
