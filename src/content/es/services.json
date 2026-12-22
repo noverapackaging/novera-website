@@ -42,14 +42,15 @@
         "title": "Tapones",
         "description": "Tapones y sistemas de cierre: bartops, cabezas de madera, de rosca, vertedores, reductores.",
         "image": "/images/family-closures.jpg",
-        "imageAlt": "Botella de destilado en vidrio transparente cerrada con un tapón de cabeza de madera, sobre fondo negro",
+        "imageAlt": "Tapón con cabeza de madera grabada y vástago de corcho, apoyado sobre cilindros de madera clara",
         "points": [
           "Cabezas de madera, sintéticas o de aluminio",
           "Vástagos de corcho microaglomerado o sintéticos",
           "Tapones vertedores y tapones de rosca",
           "Ajuste comprobado en tu boca de botella"
         ],
-        "icon": "/images/icons/closures.svg"
+        "icon": "/images/icons/closures.svg",
+        "imagePosition": "76% 60%"
       },
       {
         "title": "Cápsulas",

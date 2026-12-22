@@ -42,14 +42,15 @@
         "title": "Bouchons",
         "description": "Bouchons et systèmes de fermeture : bartops, têtes bois, à vis, verseurs, réducteurs.",
         "image": "/images/family-closures.jpg",
-        "imageAlt": "Bouteille de spiritueux en verre transparent fermée par un bouchon à tête bois, sur fond noir",
+        "imageAlt": "Bouchon à tête en bois gravé et tige en liège, posé sur des cylindres de bois clair",
         "points": [
           "Têtes en bois, en synthétique ou en aluminium",
           "Tiges en liège micro-aggloméré ou en synthétique",
           "Bouchons verseurs et capsules à vis",
           "Ajustement vérifié sur votre bague"
         ],
-        "icon": "/images/icons/closures.svg"
+        "icon": "/images/icons/closures.svg",
+        "imagePosition": "76% 60%"
       },
       {
         "title": "Capsules",

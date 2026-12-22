@@ -42,14 +42,15 @@
         "title": "Closures",
         "description": "Closures and stoppering systems: bartops, wood tops, screw caps, pourers, reducers.",
         "image": "/images/family-closures.jpg",
-        "imageAlt": "Clear glass spirits bottle sealed with a wooden-head stopper against a black background",
+        "imageAlt": "Stopper with an engraved wooden head and cork shank, resting on pale wood cylinders",
         "points": [
           "Wooden, synthetic or aluminium heads",
           "Micro-agglomerated cork or synthetic shanks",
           "Pourers and screw caps",
           "Fit checked on your neck finish"
         ],
-        "icon": "/images/icons/closures.svg"
+        "icon": "/images/icons/closures.svg",
+        "imagePosition": "76% 60%"
       },
       {
         "title": "Capsules",

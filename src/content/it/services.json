@@ -42,14 +42,15 @@
         "title": "Tappi",
         "description": "Tappi e sistemi di chiusura: bartop, teste in legno, a vite, versatori, riduttori.",
         "image": "/images/family-closures.jpg",
-        "imageAlt": "Bottiglia da spirits in vetro trasparente chiusa da un tappo con testa in legno, su fondo nero",
+        "imageAlt": "Tappo con testa in legno inciso e gambo in sughero, appoggiato su cilindri di legno chiaro",
         "points": [
           "Teste in legno, sintetico o alluminio",
           "Gambi in sughero microagglomerato o sintetico",
           "Tappi versatori e capsule a vite",
           "Compatibilità verificata sulla tua imboccatura"
         ],
-        "icon": "/images/icons/closures.svg"
+        "icon": "/images/icons/closures.svg",
+        "imagePosition": "76% 60%"
       },
       {
         "title": "Capsule",

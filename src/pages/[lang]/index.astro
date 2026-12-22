@@ -83,12 +83,13 @@ type Item = { title: string; description: string };
       </div>
       <div class="mt-14 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-12">
         {
-          services.families.items.map((f: Item & { image: string; imageAlt: string; icon: string }, i: number) => (
+          services.families.items.map((f: Item & { image: string; imageAlt: string; imagePosition?: string; icon: string }, i: number) => (
             <a href={`/${lang}/services/#${['glass', 'closures', 'capsules', 'design'][i]}`} class:list={['group block', spans[i]]}>
               <div class="overflow-hidden rounded">
                 <img
                   src={f.image}
                   alt={f.imageAlt}
+                  style={f.imagePosition && `object-position: ${f.imagePosition}`}
                   class="h-64 w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03] md:h-80 lg:h-[24rem]"
                   width="1200"
                   height="600"
