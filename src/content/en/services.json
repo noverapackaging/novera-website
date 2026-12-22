@@ -29,14 +29,15 @@
         "title": "Glass",
         "description": "Glass components: bottles and flacons, standard or bespoke formats.",
         "image": "/images/family-glass.jpg",
-        "imageAlt": "Glowing, freshly formed glass bottles on a glassworks production line",
+        "imageAlt": "Square spirits bottles in thick clear glass, empty and lined up in rows",
         "points": [
           "Classic or distinctive shapes, from miniature to one litre",
           "Extra-flint, flint or tinted glass",
           "Cork or screw neck finish",
           "Jars supplied with their lids"
         ],
-        "icon": "/images/icons/glass.svg"
+        "icon": "/images/icons/glass.svg",
+        "imagePosition": "60% 55%"
       },
       {
         "title": "Closures",

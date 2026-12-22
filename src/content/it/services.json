@@ -29,14 +29,15 @@
         "title": "Vetro",
         "description": "Componenti vetro: bottiglie e flaconi, formati standard o su misura.",
         "image": "/images/family-glass.jpg",
-        "imageAlt": "Bottiglie di vetro incandescenti appena formate su una linea di produzione in vetreria",
+        "imageAlt": "Bottiglie da spirits quadrate in vetro trasparente spesso, vuote e allineate in file",
         "points": [
           "Forme classiche o di carattere, dalla mignon al litro",
           "Vetro extrabianco, bianco o colorato",
           "Imboccatura per sughero o a vite",
           "Vasi e vasetti consegnati con le loro capsule"
         ],
-        "icon": "/images/icons/glass.svg"
+        "icon": "/images/icons/glass.svg",
+        "imagePosition": "60% 55%"
       },
       {
         "title": "Tappi",
