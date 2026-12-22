@@ -176,6 +176,8 @@ come "sede legale", con "incontri su appuntamento". Non scrivere "sud della Fran
 - **Home**: cifre chiave, prodotti con foto, sezione per i piccoli produttori, Andrea, metodo, settori, invito finale.
   I valori e MATERIALS · DESIGN · SOLUTIONS sono passati nella pagina "Chi siamo" (testi sempre in `home.json`).
 - **Servizi**: dettagli tecnici e tre livelli (standard, personalizzato, stampo) presi dalla presentazione PDF.
+- **Design e decorazione** (pagina Servizi): bottiglia disegnata che si decora in 5 passi, `src/components/Decoration.astro`;
+  testi in `services.json`, quarta famiglia (`tagline`, `mark`, `steps`).
 - **Modulo**: dopo l'invio si arriva su `/<lingua>/thanks/`, nella lingua del cliente.
 - Stili comuni (titoli, pulsanti, link) in `src/styles/global.css`.
 

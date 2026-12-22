@@ -65,17 +65,38 @@
         "icon": "/images/icons/capsules.svg"
       },
       {
-        "title": "Design & décor",
-        "description": "Serigrafia, doratura, laccatura, personalizzazione: prodotti bespoke all'immagine del tuo marchio.",
+        "title": "Design e decorazione",
+        "description": "Laccatura, serigrafia, doratura, incisione: la bottiglia arriva già decorata, pronta da riempire, con l'identità del tuo marchio.",
         "image": "/images/family-decoration.jpg",
         "imageAlt": "Flacone dorato con decoro in rilievo e tappo lavorato, accanto a un cofanetto in pelle",
-        "points": [
-          "Laccatura, serigrafia e doratura",
-          "Incisione nel vetro",
-          "Logo inciso al laser sul tappo",
-          "Colore della capsula su misura"
+        "icon": "/images/icons/design.svg",
+        "tagline": "Qui la bottiglia diventa tua.",
+        "mark": [
+          "IL TUO",
+          "MARCHIO"
         ],
-        "icon": "/images/icons/design.svg"
+        "steps": [
+          {
+            "title": "Forma",
+            "description": "Una sagoma classica o uno stampo solo tuo, con incisioni nel vetro."
+          },
+          {
+            "title": "Laccatura",
+            "description": "Il colore avvolge il vetro. Il tono si sceglie insieme al resto della bottiglia."
+          },
+          {
+            "title": "Serigrafia",
+            "description": "Nome, disegno e testi stampati direttamente sul vetro, senza etichetta."
+          },
+          {
+            "title": "Doratura",
+            "description": "Un filetto, un simbolo, un bordo: l'oro va dove deve cadere l'occhio."
+          },
+          {
+            "title": "Tappo",
+            "description": "Testa nel colore che vuoi e logo inciso al laser, sopra o di lato."
+          }
+        ]
       }
     ]
   },

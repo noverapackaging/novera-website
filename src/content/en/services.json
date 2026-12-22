@@ -65,17 +65,38 @@
         "icon": "/images/icons/capsules.svg"
       },
       {
-        "title": "Design & decoration",
-        "description": "Screen printing, gilding, lacquering, customization: bespoke products true to your brand.",
+        "title": "Design and decoration",
+        "description": "Lacquering, screen printing, gilding, engraving: your bottle arrives decorated, ready to fill and true to your brand.",
         "image": "/images/family-decoration.jpg",
         "imageAlt": "Gold bottle with embossed decoration and an ornate stopper, beside a leather box",
-        "points": [
-          "Lacquering, screen printing and gilding",
-          "Engraving in the glass",
-          "Logo laser-engraved on the stopper",
-          "Custom capsule colour"
+        "icon": "/images/icons/design.svg",
+        "tagline": "This is where the bottle becomes yours.",
+        "mark": [
+          "YOUR",
+          "BRAND"
         ],
-        "icon": "/images/icons/design.svg"
+        "steps": [
+          {
+            "title": "Shape",
+            "description": "A classic silhouette or a mould of your own, with engraving in the glass."
+          },
+          {
+            "title": "Lacquering",
+            "description": "Colour wraps the glass. The shade is chosen together with the rest of the bottle."
+          },
+          {
+            "title": "Screen printing",
+            "description": "Name, artwork and text printed straight onto the glass, no label needed."
+          },
+          {
+            "title": "Gilding",
+            "description": "A fine line, a symbol, a rim: gold goes where the eye should land."
+          },
+          {
+            "title": "Stopper",
+            "description": "A head in the colour you choose, with your logo laser-engraved on the top or side."
+          }
+        ]
       }
     ]
   },

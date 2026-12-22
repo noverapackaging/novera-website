@@ -1,0 +1,151 @@
+---
+// Design and decoration: a line-drawn bottle (same language as the brand
+// icons) that gets dressed step by step. Steps are cumulative: choosing
+// "gilding" shows shape + lacquer + print + gilding. Texts are in
+// src/content/<lang>/services.json (4th family: tagline, mark, steps).
+interface Props {
+  family: {
+    title: string;
+    description: string;
+    tagline: string;
+    mark: string[];
+    steps: { title: string; description: string }[];
+  };
+}
+const { family } = Astro.props;
+const last = family.steps.length;
+const body =
+  'M152 130V178C152 208 84 212 84 268V572Q84 600 112 600H248Q276 600 276 572V268C276 212 208 208 208 178V130Z';
+// Sunburst above the name
+const rays = Array.from({ length: 13 }, (_, i) => {
+  const a = Math.PI * (i / 12);
+  const r = i % 2 === 0 ? 62 : 50;
+  const p = (d: number) => `${(180 - Math.cos(a) * d).toFixed(1)} ${(362 - Math.sin(a) * d).toFixed(1)}`;
+  return `M${p(24)}L${p(r)}`;
+}).join('');
+const flutes = Array.from({ length: 11 }, (_, i) => `M${105 + i * 15} 520V580`).join('');
+---
+
+<section id="design" class="bg-deep-eucalyptus text-warm-ivory">
+  <div class="wrap section grid lg:grid-cols-12 lg:gap-x-10">
+    <div class="lg:col-span-6 lg:self-end">
+      <h3 class="font-display text-lg font-semibold text-sand">{family.title}</h3>
+      <p class="title-xl mt-4">{family.tagline}</p>
+      <p class="lead mt-6 max-w-xl text-warm-ivory/80">{family.description}</p>
+    </div>
+
+    <div class="deco mt-10 flex justify-center lg:col-span-5 lg:col-start-8 lg:row-span-2 lg:row-start-1 lg:mt-0 lg:items-center" data-deco data-step={last}>
+      <svg viewBox="60 20 240 600" class="h-[18rem] w-auto md:h-[28rem] lg:h-[40rem]" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <defs><clipPath id="deco-body"><path d={body} /></clipPath></defs>
+        <g clip-path="url(#deco-body)"><rect class="lacquer" x="80" y="125" width="200" height="480" fill="#F3F0E9" /></g>
+        <path class="flutes" d={flutes} stroke-width="1.5" />
+        <path d={body} stroke="#F3F0E9" stroke-width="2" />
+        <rect class="ring" x="143" y="112" width="74" height="18" rx="5" stroke-width="2" />
+        <g class="print" fill="#1E3D35" font-family="Manrope, sans-serif" font-weight="600" text-anchor="middle">
+          <text x="182" y="404" font-size="19" letter-spacing="4">{family.mark[0]}</text>
+          <text x="182" y="431" font-size="19" letter-spacing="4">{family.mark[1]}</text>
+          <path d="M112 460H248M112 466H248" stroke="#1E3D35" stroke-width="1" />
+        </g>
+        <g class="gold" stroke="#A47B4F" stroke-width="2.5">
+          <path pathLength="1" d={rays} />
+          <path pathLength="1" d="M108 374H252" />
+          <path pathLength="1" d="M85 500H275" />
+          <path pathLength="1" d="M152 164H208" />
+        </g>
+        <g class="stopper">
+          <rect x="137" y="50" width="86" height="60" rx="6" fill="#C9BBA5" />
+          <circle cx="180" cy="80" r="17" stroke="#1E3D35" stroke-width="1.5" />
+          <path d="M171 85A9 9 0 0 1 189 85M180 68V72M170 72L172.500 75M190 72L187.500 75M168 88H192" stroke="#1E3D35" stroke-width="1.5" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="lg:col-span-6 lg:col-start-1 lg:row-start-2 lg:min-h-[27rem]">
+      <ol class="mt-8 border-b border-warm-ivory/20" data-deco-steps>
+        {
+          family.steps.map((s, i) => (
+            <li class="border-t border-warm-ivory/20">
+              <button
+                type="button"
+                data-to={i + 1}
+                aria-expanded={i + 1 === last ? 'true' : 'false'}
+                aria-controls={`deco-${i + 1}`}
+                class="step flex w-full items-center gap-5 py-4 text-left font-display text-xl font-medium md:text-2xl"
+              >
+                <span class="dot h-3 w-3 shrink-0 rounded-full border-2 border-bronze" aria-hidden="true" />
+                {s.title}
+              </button>
+              <div id={`deco-${i + 1}`} class="panel">
+                <p class="overflow-hidden pl-8 leading-relaxed text-warm-ivory/80"><span class="block max-w-md pb-5">{s.description}</span></p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+  .deco :is(.lacquer, .flutes, .ring, .print, .gold path, .stopper) {
+    transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.6s ease, stroke 0.6s ease,
+      fill 0.6s ease, stroke-dashoffset 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .flutes { stroke: #c9bba5; }
+  .ring { stroke: #f3f0e9; fill: transparent; }
+  .gold path { stroke-dasharray: 1; stroke-dashoffset: 0; }
+
+  /* What is still missing at each step */
+  .deco[data-step='1'] .lacquer { transform: translateY(490px); }
+  .deco:is([data-step='1'], [data-step='2']) .print { opacity: 0; }
+  .deco:is([data-step='1'], [data-step='2'], [data-step='3']) .gold path { stroke-dashoffset: 1; opacity: 0; }
+  .deco:is([data-step='4'], [data-step='5']) .ring { stroke: #a47b4f; fill: #a47b4f; }
+  .deco:not([data-step='5']) .stopper { transform: translateY(-34px); opacity: 0; }
+
+  .step { transition: color 0.3s ease; color: rgb(243 240 233 / 0.7); }
+  .step:hover, .step[aria-expanded='true'] { color: #f3f0e9; }
+  .step[data-done] .dot { background-color: #a47b4f; }
+  .panel { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.4s ease, visibility 0.4s; }
+  .step[aria-expanded='true'] + .panel { grid-template-rows: 1fr; visibility: visible; }
+</style>
+
+<script>
+  const stage = document.querySelector<HTMLElement>('[data-deco]');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-deco-steps] button')];
+  if (stage && buttons.length) {
+    let timer: number | undefined;
+    const go = (n: number) => {
+      stage.dataset.step = String(n);
+      buttons.forEach((b, i) => {
+        b.setAttribute('aria-expanded', String(i + 1 === n));
+        b.toggleAttribute('data-done', i + 1 <= n);
+      });
+    };
+    go(buttons.length);
+    buttons.forEach((b) =>
+      b.addEventListener('click', () => {
+        clearInterval(timer);
+        observer?.disconnect();
+        go(Number(b.dataset.to));
+      })
+    );
+    // Dress the bottle once, the first time it comes into view
+    let observer: IntersectionObserver | undefined;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (!entry.isIntersecting) return;
+          observer?.disconnect();
+          let n = 1;
+          go(n);
+          timer = window.setInterval(() => {
+            go(++n);
+            if (n >= buttons.length) clearInterval(timer);
+          }, 1500);
+        },
+        { threshold: 0.5 }
+      );
+      observer.observe(stage);
+    }
+  }
+</script>

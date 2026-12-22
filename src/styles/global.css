@@ -41,7 +41,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 6rem; /* room for the sticky header */
+  scroll-padding-top: 4.5rem; /* room for the sticky header */
   -webkit-font-smoothing: antialiased;
 }
 

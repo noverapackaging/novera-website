@@ -66,16 +66,37 @@
       },
       {
         "title": "Diseño y decoración",
-        "description": "Serigrafía, dorado, lacado, personalización: productos bespoke fieles a tu marca.",
+        "description": "Lacado, serigrafía, dorado, grabado: la botella llega decorada, lista para llenar y fiel a tu marca.",
         "image": "/images/family-decoration.jpg",
         "imageAlt": "Frasco dorado con decoración en relieve y tapón trabajado, junto a un estuche de piel",
-        "points": [
-          "Lacado, serigrafía y dorado",
-          "Grabado en el vidrio",
-          "Logo grabado con láser en el tapón",
-          "Color de cápsula a medida"
+        "icon": "/images/icons/design.svg",
+        "tagline": "Aquí la botella se hace tuya.",
+        "mark": [
+          "TU",
+          "MARCA"
         ],
-        "icon": "/images/icons/design.svg"
+        "steps": [
+          {
+            "title": "Forma",
+            "description": "Una silueta clásica o un molde solo tuyo, con grabado en el vidrio."
+          },
+          {
+            "title": "Lacado",
+            "description": "El color envuelve el vidrio. El tono se elige junto con el resto de la botella."
+          },
+          {
+            "title": "Serigrafía",
+            "description": "Nombre, dibujo y textos impresos directamente sobre el vidrio, sin etiqueta."
+          },
+          {
+            "title": "Dorado",
+            "description": "Un filete, un símbolo, un borde: el oro va donde debe detenerse la mirada."
+          },
+          {
+            "title": "Tapón",
+            "description": "Cabeza del color que elijas y logo grabado con láser, arriba o en el lateral."
+          }
+        ]
       }
     ]
   },

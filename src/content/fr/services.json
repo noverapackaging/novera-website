@@ -65,17 +65,38 @@
         "icon": "/images/icons/capsules.svg"
       },
       {
-        "title": "Design & décor",
-        "description": "Sérigraphie, dorure, laquage, personnalisation : des produits bespoke à l'image de votre marque.",
+        "title": "Design et décor",
+        "description": "Laquage, sérigraphie, dorure, gravure : la bouteille arrive décorée, prête à remplir, à l'image de votre marque.",
         "image": "/images/family-decoration.jpg",
         "imageAlt": "Flacon doré au décor en relief et bouchon ouvragé, à côté d'un coffret en cuir",
-        "points": [
-          "Laquage, sérigraphie et dorure",
-          "Gravure dans le verre",
-          "Logo gravé au laser sur le bouchon",
-          "Teinte de capsule sur mesure"
+        "icon": "/images/icons/design.svg",
+        "tagline": "Ici, la bouteille devient la vôtre.",
+        "mark": [
+          "VOTRE",
+          "MARQUE"
         ],
-        "icon": "/images/icons/design.svg"
+        "steps": [
+          {
+            "title": "Forme",
+            "description": "Une silhouette classique ou un moule rien qu'à vous, avec gravure dans le verre."
+          },
+          {
+            "title": "Laquage",
+            "description": "La couleur enveloppe le verre. La teinte se choisit avec le reste de la bouteille."
+          },
+          {
+            "title": "Sérigraphie",
+            "description": "Nom, dessin et textes imprimés directement sur le verre, sans étiquette."
+          },
+          {
+            "title": "Dorure",
+            "description": "Un filet, un symbole, un bord : l'or se pose là où l'œil doit s'arrêter."
+          },
+          {
+            "title": "Bouchon",
+            "description": "Tête à la couleur de votre choix et logo gravé au laser, dessus ou sur le côté."
+          }
+        ]
       }
     ]
   },
