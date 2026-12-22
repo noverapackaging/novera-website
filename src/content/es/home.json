@@ -128,5 +128,62 @@
         "description": "Serigrafía, dorado, lacado, personalización: productos bespoke fieles a tu marca."
       }
     ]
+  },
+  "proof": [
+    {
+      "figure": "12 años",
+      "label": "y más en el packaging de vinos y espirituosos"
+    },
+    {
+      "figure": "1",
+      "label": "único interlocutor, del presupuesto a la entrega"
+    },
+    {
+      "figure": "4",
+      "label": "idiomas: español, francés, italiano, inglés"
+    },
+    {
+      "figure": "48 h",
+      "label": "para responder a tu solicitud"
+    }
+  ],
+  "products": {
+    "heading": "De la botella a la cápsula, un conjunto coherente.",
+    "intro": "Vidrio, cierre, cápsula y decoración elegidos juntos, para que cada pieza encaje con las demás.",
+    "linkLabel": "Ver los servicios"
+  },
+  "reassurance": {
+    "heading": "Pequeño productor o gran marca, la misma exigencia.",
+    "intro": "¿Lanzas tu primera botella o una serie limitada? Tienes acceso a los mismos fabricantes reconocidos, con un proyecto a tu escala.",
+    "items": [
+      {
+        "title": "Prueba antes de comprometerte",
+        "description": "Recibes muestras para ensayar en tu línea antes de hacer el pedido."
+      },
+      {
+        "title": "Empieza sin costes de molde",
+        "description": "Los modelos estándar de nuestros socios están disponibles sin costes de utillaje. El diseño a medida puede venir después."
+      },
+      {
+        "title": "Pide lo que necesitas",
+        "description": "Las series pequeñas son posibles: las cápsulas estándar, por ejemplo, se entregan por cajas, sin palé completo."
+      },
+      {
+        "title": "Sabes qué esperar",
+        "description": "La propuesta es clara desde el principio, con precios y plazos."
+      }
+    ]
+  },
+  "founder": {
+    "heading": "Tu interlocutor soy yo.",
+    "paragraphs": [
+      "Detrás de cada botella lograda hay una cadena de fabricantes que conocer y coordinar. Es mi oficio desde hace más de doce años.",
+      "De la primera llamada a la entrega hablas siempre con la misma persona: alguien que conoce tu proyecto y responde de él."
+    ],
+    "linkLabel": "Saber más"
+  },
+  "closing": {
+    "heading": "Cuéntame tu proyecto.",
+    "text": "Una idea, un boceto o un pliego completo: cualquier punto de partida es bueno. Te respondo en 48 horas."
   }
 }

@@ -29,31 +29,59 @@
         "title": "Glass",
         "description": "Glass components: bottles and flacons, standard or bespoke formats.",
         "image": "/images/family-glass.jpg",
-        "imageAlt": "Glowing, freshly formed glass bottles on a glassworks production line"
+        "imageAlt": "Glowing, freshly formed glass bottles on a glassworks production line",
+        "points": [
+          "Classic or distinctive shapes, from miniature to one litre",
+          "Extra-flint, flint or tinted glass",
+          "Cork or screw neck finish",
+          "Jars supplied with their lids"
+        ],
+        "icon": "/images/icons/glass.svg"
       },
       {
         "title": "Closures",
         "description": "Closures and stoppering systems: bartops, wood tops, screw caps, pourers, reducers.",
         "image": "/images/family-closures.jpg",
-        "imageAlt": "Clear glass spirits bottle sealed with a wooden-head stopper against a black background"
+        "imageAlt": "Clear glass spirits bottle sealed with a wooden-head stopper against a black background",
+        "points": [
+          "Wooden, synthetic or aluminium heads",
+          "Micro-agglomerated cork or synthetic shanks",
+          "Pourers and screw caps",
+          "Fit checked on your neck finish"
+        ],
+        "icon": "/images/icons/closures.svg"
       },
       {
         "title": "Capsules",
         "description": "Shrink PVC capsules and overcaps, for a clean finish.",
         "image": "/images/family-capsules.jpg",
-        "imageAlt": "Wine bottle necks dressed in red capsules against a black background"
+        "imageAlt": "Wine bottle necks dressed in red capsules against a black background",
+        "points": [
+          "Clear or tinted PVC, sized to your neck",
+          "Easy-open tear tab",
+          "Overcapsules to cover a bar-top stopper",
+          "Standard references shipped by the carton"
+        ],
+        "icon": "/images/icons/capsules.svg"
       },
       {
         "title": "Design & decoration",
         "description": "Screen printing, gilding, lacquering, customization: bespoke products true to your brand.",
         "image": "/images/family-decoration.jpg",
-        "imageAlt": "Gold bottle with embossed decoration and an ornate stopper, beside a leather box"
+        "imageAlt": "Gold bottle with embossed decoration and an ornate stopper, beside a leather box",
+        "points": [
+          "Lacquering, screen printing and gilding",
+          "Engraving in the glass",
+          "Logo laser-engraved on the stopper",
+          "Custom capsule colour"
+        ],
+        "icon": "/images/icons/design.svg"
       }
     ]
   },
   "contact": {
     "heading": "A packaging project? Let's talk.",
-    "description": "A question, a brief, a quote request? Write to us: our team replies within 48 hours.",
+    "description": "A question, a brief, a quote request? Write to me and I will reply within 48 hours.",
     "formLabels": {
       "name": "Name",
       "company": "Company",
@@ -64,6 +92,25 @@
     "successMessage": "Thank you, your message has been sent.",
     "privacyNotice": "By sending this form, you agree that NOVERA may use your data to answer your request.",
     "privacyLinkLabel": "Privacy policy",
-    "privacyHref": "/en/legal/#privacy"
+    "privacyHref": "/en/legal/#privacy",
+    "directHeading": "Would you rather talk it through?",
+    "thanksText": "I have received your request and will reply within 48 hours. Andrea Brondi"
+  },
+  "options": {
+    "heading": "Standard or bespoke, depending on your project",
+    "items": [
+      {
+        "title": "Standard models",
+        "description": "Proven models, available from our partners, with no tooling costs. The simplest starting point."
+      },
+      {
+        "title": "Customisation",
+        "description": "Starting from an existing base: colour, decoration, engraving, stopper or capsule finish."
+      },
+      {
+        "title": "Bespoke mould",
+        "description": "A shape that belongs only to you: study, drawings and a dedicated mould, developed with the manufacturer."
+      }
+    ]
   }
 }

@@ -10,35 +10,66 @@ interface Props {
 }
 const { locale, siteName, nav, languageSwitcherLabel } = Astro.props;
 const currentPath = Astro.url.pathname;
+const links = [
+  { href: `/${locale}/`, label: nav.home },
+  { href: `/${locale}/services/`, label: nav.services },
+  { href: `/${locale}/about/`, label: nav.about },
+];
+const isCurrent = (href: string) => currentPath.replace(/\/?$/, '/') === href;
 ---
 
-<header class="bg-deep-eucalyptus text-warm-ivory">
-  <div class="mx-auto flex max-w-content items-center justify-between px-6 py-5">
-    <a href={`/${locale}/`} class="flex items-center gap-3">
-      <img
-        src="/images/novera-wordmark.svg"
-        alt={siteName}
-        class="h-7 w-auto"
-        width="86"
-        height="28"
-      />
+<header class="sticky top-0 z-50 border-b border-warm-ivory/10 bg-deep-eucalyptus text-warm-ivory">
+  <div class="wrap flex items-center justify-between gap-6 py-3">
+    {/* Brand book: the wordmark is never shown under 120px wide */}
+    <a href={`/${locale}/`} class="shrink-0">
+      <img src="/images/novera-wordmark.svg" alt={`${siteName} Packaging`} class="-ml-2 h-auto w-[132px] md:w-[148px]" width="148" height="48" />
     </a>
 
-    <nav aria-label={nav.home} class="hidden items-center gap-8 font-display text-sm uppercase tracking-wide md:flex">
-      <a href={`/${locale}/`} class="transition-colors hover:text-sand">{nav.home}</a>
-      <a href={`/${locale}/services/`} class="transition-colors hover:text-sand">{nav.services}</a>
-      <a href={`/${locale}/about/`} class="transition-colors hover:text-sand">{nav.about}</a>
-      <a href={`/${locale}/services/#contact`} class="transition-colors hover:text-sand">{nav.contact}</a>
+    <nav aria-label="Menu" class="hidden items-center gap-9 font-display text-[0.9375rem] font-medium md:flex">
+      {
+        links.map((l) => (
+          <a
+            href={l.href}
+            aria-current={isCurrent(l.href) ? 'page' : undefined}
+            class:list={[
+              'border-b-2 py-1 transition-colors hover:border-warm-ivory/50',
+              isCurrent(l.href) ? 'border-bronze' : 'border-transparent',
+            ]}
+          >
+            {l.label}
+          </a>
+        ))
+      }
     </nav>
 
-    <LanguageSwitcher currentLocale={locale} currentPath={currentPath} label={languageSwitcherLabel} />
-  </div>
+    <div class="hidden items-center gap-6 md:flex">
+      <LanguageSwitcher currentLocale={locale} currentPath={currentPath} label={languageSwitcherLabel} />
+      <a href={`/${locale}/services/#contact`} class="btn btn-ivory !min-h-0 !px-5 !py-2.5 !text-sm">{nav.contact}</a>
+    </div>
 
-  {/* Mobile nav — simple, always visible below the logo row on small screens */}
-  <nav aria-label={nav.home} class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-warm-ivory/10 py-3 font-display text-xs uppercase tracking-wide md:hidden">
-    <a href={`/${locale}/`} class="hover:text-sand">{nav.home}</a>
-    <a href={`/${locale}/services/`} class="hover:text-sand">{nav.services}</a>
-    <a href={`/${locale}/about/`} class="hover:text-sand">{nav.about}</a>
-    <a href={`/${locale}/services/#contact`} class="hover:text-sand">{nav.contact}</a>
-  </nav>
+    {/* Mobile menu: native <details>, no script needed */}
+    <details class="group md:hidden">
+      <summary class="flex h-11 w-11 cursor-pointer list-none items-center justify-center [&::-webkit-details-marker]:hidden">
+        <span class="sr-only">Menu</span>
+        <svg viewBox="0 0 24 24" class="h-7 w-7 group-open:hidden" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" /></svg>
+        <svg viewBox="0 0 24 24" class="hidden h-7 w-7 group-open:block" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg>
+      </summary>
+      <div class="absolute inset-x-0 top-full border-t border-warm-ivory/10 bg-deep-eucalyptus px-6 pb-8 pt-3 shadow-xl">
+        <nav aria-label="Menu" class="flex flex-col font-display text-xl font-medium">
+          {links.map((l) => <a href={l.href} class="border-b border-warm-ivory/10 py-4">{l.label}</a>)}
+          <a href={`/${locale}/services/#contact`} data-close-menu class="border-b border-warm-ivory/10 py-4">{nav.contact}</a>
+        </nav>
+        <div class="-ml-1.5 mt-6">
+          <LanguageSwitcher currentLocale={locale} currentPath={currentPath} label={languageSwitcherLabel} />
+        </div>
+      </div>
+    </details>
+  </div>
 </header>
+
+<script>
+  // On the services page the contact link only scrolls: close the menu after the tap.
+  document.querySelectorAll('[data-close-menu]').forEach((a) =>
+    a.addEventListener('click', () => a.closest('details')?.removeAttribute('open'))
+  );
+</script>

@@ -1,10 +1,10 @@
 {
   "seoTitle": "NOVERA · Packaging premium pour spiritueux, vin et épicerie fine",
-  "seoDescription": "Sourcing & supply partner en packaging premium : verre, bouchons, capsules. Nous relions votre marque aux meilleurs fabricants européens.",
+  "seoDescription": "Sourcing & supply partner en packaging premium : verre, bouchons, capsules. Nous relions votre marque aux meilleurs fabricants européens.",
   "hero": {
     "eyebrow": "Sourcing and Supply Partner",
     "headline": "Le packaging qui élève votre marque.",
-    "intro": "Bouteilles, bouchons et capsules pour les spiritueux, le vin et l'épicerie fine. Nous connaissons les meilleurs verriers et fabricants européens et orchestrons chaque étape pour vous : un seul interlocuteur, du choix du modèle à la livraison.",
+    "intro": "Bouteilles, bouchons et capsules pour les spiritueux, le vin et l'épicerie fine. Nous connaissons les meilleurs verriers et fabricants européens et orchestrons chaque étape pour vous : un seul interlocuteur, du choix du modèle à la livraison.",
     "ctaLabel": "Demander des échantillons",
     "ctaHref": "/fr/services/#contact",
     "image": "/images/hero-bottle.jpg",
@@ -17,15 +17,15 @@
     "items": [
       {
         "label": "MATERIALS",
-        "description": "La matière est notre point d'origine. Du sable naît le verre, du verre naît la bouteille : nous connaissons cette chaîne et nous l'orchestrons pour vous, du grain au produit fini."
+        "description": "La matière est notre point d'origine. Du sable naît le verre, du verre naît la bouteille : nous connaissons cette chaîne et nous l'orchestrons pour vous, du grain au produit fini."
       },
       {
         "label": "DESIGN",
-        "description": "Nous mettons l'exigence esthétique et le souci du détail au service de chaque marque. Formats, finitions, personnalisation : votre identité prend corps."
+        "description": "Nous mettons l'exigence esthétique et le souci du détail au service de chaque marque. Formats, finitions, personnalisation : votre identité prend corps."
       },
       {
         "label": "SOLUTIONS",
-        "description": "Sourcing, design, logistique : nous couvrons toute la chaîne, et vous n'avez qu'un seul interlocuteur pour tout votre packaging."
+        "description": "Sourcing, design, logistique : nous couvrons toute la chaîne, et vous n'avez qu'un seul interlocuteur pour tout votre packaging."
       }
     ]
   },
@@ -35,7 +35,7 @@
     "items": [
       {
         "title": "Brief",
-        "description": "Vous nous décrivez votre produit, vos volumes, votre budget et votre calendrier. Nous posons les bonnes questions techniques : col, bouchage, remplissage, décor."
+        "description": "Vous nous décrivez votre produit, vos volumes, votre budget et votre calendrier. Nous posons les bonnes questions techniques : col, bouchage, remplissage, décor."
       },
       {
         "title": "Sélection",
@@ -43,7 +43,7 @@
       },
       {
         "title": "Échantillons et BAT",
-        "description": "Échantillons, fiches techniques et BAT : chaque détail est validé avec vous avant la production."
+        "description": "Échantillons, fiches techniques et BAT : chaque détail est validé avec vous avant la production."
       },
       {
         "title": "Production",
@@ -70,7 +70,7 @@
       },
       {
         "title": "Réactivité",
-        "description": "Une réponse rapide et fiable à chaque étape : c'est l'avantage d'un partenaire agile.",
+        "description": "Une réponse rapide et fiable à chaque étape : c'est l'avantage d'un partenaire agile.",
         "icon": "bolt"
       },
       {
@@ -113,11 +113,11 @@
     "items": [
       {
         "name": "Verre",
-        "description": "Composants verre : bouteilles et flacons, formats standard ou sur-mesure."
+        "description": "Composants verre : bouteilles et flacons, formats standard ou sur-mesure."
       },
       {
         "name": "Bouchons",
-        "description": "Bouchons et systèmes de fermeture : bartops, têtes bois, à vis, verseurs, réducteurs."
+        "description": "Bouchons et systèmes de fermeture : bartops, têtes bois, à vis, verseurs, réducteurs."
       },
       {
         "name": "Capsules",
@@ -125,8 +125,65 @@
       },
       {
         "name": "Design & décor",
-        "description": "Sérigraphie, dorure, laquage, personnalisation : des produits bespoke à l'image de votre marque."
+        "description": "Sérigraphie, dorure, laquage, personnalisation : des produits bespoke à l'image de votre marque."
       }
     ]
+  },
+  "proof": [
+    {
+      "figure": "12 ans",
+      "label": "et plus dans le packaging des vins et spiritueux"
+    },
+    {
+      "figure": "1",
+      "label": "seul interlocuteur, du devis à la livraison"
+    },
+    {
+      "figure": "4",
+      "label": "langues : français, italien, anglais, espagnol"
+    },
+    {
+      "figure": "48 h",
+      "label": "pour une réponse à votre demande"
+    }
+  ],
+  "products": {
+    "heading": "De la bouteille à la capsule, un ensemble cohérent.",
+    "intro": "Verre, bouchage, habillage et décor choisis ensemble, pour que chaque pièce s'ajuste aux autres.",
+    "linkLabel": "Voir nos services"
+  },
+  "reassurance": {
+    "heading": "Petite maison ou grande marque, la même exigence.",
+    "intro": "Vous lancez votre première cuvée ou une série limitée ? Vous avez accès aux mêmes fabricants reconnus, avec un projet à votre échelle.",
+    "items": [
+      {
+        "title": "Tester avant de s'engager",
+        "description": "Vous recevez des échantillons à essayer sur votre ligne avant de passer commande."
+      },
+      {
+        "title": "Démarrer sans frais de moule",
+        "description": "Les modèles standard de nos partenaires sont disponibles sans frais d'outillage. Le sur-mesure peut venir ensuite."
+      },
+      {
+        "title": "Commander à votre mesure",
+        "description": "Des petites séries sont possibles : les capsules standard, par exemple, sont livrées au carton, sans palette complète."
+      },
+      {
+        "title": "Savoir à quoi s'attendre",
+        "description": "Votre proposition est claire dès le départ, prix et délais compris."
+      }
+    ]
+  },
+  "founder": {
+    "heading": "Votre interlocuteur, c'est moi.",
+    "paragraphs": [
+      "Derrière chaque bouteille réussie, il y a une chaîne de fabricants qu'il faut connaître et coordonner. C'est mon métier depuis plus de douze ans.",
+      "Du premier appel à la livraison, vous parlez à la même personne : quelqu'un qui connaît votre projet et qui en répond."
+    ],
+    "linkLabel": "En savoir plus"
+  },
+  "closing": {
+    "heading": "Parlez-moi de votre projet.",
+    "text": "Une idée, un croquis ou un cahier des charges complet : tout est un bon point de départ. Je vous réponds sous 48 h."
   }
 }

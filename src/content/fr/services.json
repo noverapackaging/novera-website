@@ -1,9 +1,9 @@
 {
   "seoTitle": "Services · Sourcing, design et logistique packaging · NOVERA",
-  "seoDescription": "De la spécification à la livraison : sourcing, design et logistique. Un seul partenaire pour tout votre packaging premium.",
+  "seoDescription": "De la spécification à la livraison : sourcing, design et logistique. Un seul partenaire pour tout votre packaging premium.",
   "hero": {
     "heading": "Nos services",
-    "intro": "Nous vous accompagnons de bout en bout, de la définition du besoin jusqu'à la livraison : un seul partenaire pour l'ensemble de votre packaging."
+    "intro": "Nous vous accompagnons de bout en bout, de la définition du besoin jusqu'à la livraison : un seul partenaire pour l'ensemble de votre packaging."
   },
   "process": {
     "heading": "De la source à la solution",
@@ -27,33 +27,61 @@
     "items": [
       {
         "title": "Verre",
-        "description": "Composants verre : bouteilles et flacons, formats standard ou sur-mesure.",
+        "description": "Composants verre : bouteilles et flacons, formats standard ou sur-mesure.",
         "image": "/images/family-glass.jpg",
-        "imageAlt": "Bouteilles en verre incandescentes tout juste formées sur une ligne de production en verrerie"
+        "imageAlt": "Bouteilles en verre incandescentes tout juste formées sur une ligne de production en verrerie",
+        "points": [
+          "Formes classiques ou de caractère, de la mignonnette au litre",
+          "Verre extra-blanc, blanc ou teinté",
+          "Bague liège ou bague à vis",
+          "Pots et bocaux livrés avec leurs capsules"
+        ],
+        "icon": "/images/icons/glass.svg"
       },
       {
         "title": "Bouchons",
-        "description": "Bouchons et systèmes de fermeture : bartops, têtes bois, à vis, verseurs, réducteurs.",
+        "description": "Bouchons et systèmes de fermeture : bartops, têtes bois, à vis, verseurs, réducteurs.",
         "image": "/images/family-closures.jpg",
-        "imageAlt": "Bouteille de spiritueux en verre transparent fermée par un bouchon à tête bois, sur fond noir"
+        "imageAlt": "Bouteille de spiritueux en verre transparent fermée par un bouchon à tête bois, sur fond noir",
+        "points": [
+          "Têtes en bois, en synthétique ou en aluminium",
+          "Tiges en liège micro-aggloméré ou en synthétique",
+          "Bouchons verseurs et capsules à vis",
+          "Ajustement vérifié sur votre bague"
+        ],
+        "icon": "/images/icons/closures.svg"
       },
       {
         "title": "Capsules",
         "description": "Capsules PVC thermorétractables et surbouchages, pour une finition nette.",
         "image": "/images/family-capsules.jpg",
-        "imageAlt": "Cols de bouteilles de vin coiffés de capsules rouges, sur fond noir"
+        "imageAlt": "Cols de bouteilles de vin coiffés de capsules rouges, sur fond noir",
+        "points": [
+          "PVC transparent ou teinté, au diamètre de votre col",
+          "Ouverture facile par languette",
+          "Surcapsules pour coiffer un bouchon à tête",
+          "Références standard livrées au carton"
+        ],
+        "icon": "/images/icons/capsules.svg"
       },
       {
         "title": "Design & décor",
-        "description": "Sérigraphie, dorure, laquage, personnalisation : des produits bespoke à l'image de votre marque.",
+        "description": "Sérigraphie, dorure, laquage, personnalisation : des produits bespoke à l'image de votre marque.",
         "image": "/images/family-decoration.jpg",
-        "imageAlt": "Flacon doré au décor en relief et bouchon ouvragé, à côté d'un coffret en cuir"
+        "imageAlt": "Flacon doré au décor en relief et bouchon ouvragé, à côté d'un coffret en cuir",
+        "points": [
+          "Laquage, sérigraphie et dorure",
+          "Gravure dans le verre",
+          "Logo gravé au laser sur le bouchon",
+          "Teinte de capsule sur mesure"
+        ],
+        "icon": "/images/icons/design.svg"
       }
     ]
   },
   "contact": {
-    "heading": "Un projet de packaging ? Parlons-en.",
-    "description": "Une question, un cahier des charges, un besoin de devis ? Écrivez-nous, notre équipe vous répond sous 48h.",
+    "heading": "Un projet de packaging ? Parlons-en.",
+    "description": "Une question, un cahier des charges, un besoin de devis ? Écrivez-moi, je vous réponds sous 48 h.",
     "formLabels": {
       "name": "Nom",
       "company": "Société",
@@ -64,6 +92,25 @@
     "successMessage": "Merci, votre message a bien été envoyé.",
     "privacyNotice": "En envoyant ce formulaire, vous acceptez que NOVERA utilise vos données pour répondre à votre demande.",
     "privacyLinkLabel": "Politique de confidentialité",
-    "privacyHref": "/fr/legal/#privacy"
+    "privacyHref": "/fr/legal/#privacy",
+    "directHeading": "Préférez-vous en parler de vive voix ?",
+    "thanksText": "J'ai bien reçu votre demande et je vous réponds sous 48 h. Andrea Brondi"
+  },
+  "options": {
+    "heading": "Standard ou sur mesure, selon votre projet",
+    "items": [
+      {
+        "title": "Modèles standard",
+        "description": "Des modèles éprouvés, disponibles chez nos partenaires, sans frais d'outillage. Le point de départ le plus simple."
+      },
+      {
+        "title": "Personnalisation",
+        "description": "À partir d'une base existante : couleur, décor, gravure, finition du bouchon ou de la capsule."
+      },
+      {
+        "title": "Moule sur mesure",
+        "description": "Une forme qui n'appartient qu'à vous : étude, plans et moule dédié, développés avec le fabricant."
+      }
+    ]
   }
 }

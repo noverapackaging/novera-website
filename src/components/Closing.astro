@@ -1,0 +1,26 @@
+---
+// Final invitation to get in touch, shown at the bottom of Home and About.
+import type { Locale } from '../i18n/locales';
+interface Props {
+  locale: Locale;
+  heading: string;
+  text: string;
+  ctaLabel: string;
+  whatsappLabel: string;
+  whatsappNumber: string;
+}
+const { locale, heading, text, ctaLabel, whatsappLabel, whatsappNumber } = Astro.props;
+---
+
+<section class="bg-deep-eucalyptus text-warm-ivory">
+  <div class="wrap section grid items-end gap-10 lg:grid-cols-12">
+    <div class="lg:col-span-7">
+      <h2 class="title-xl">{heading}</h2>
+      <p class="lead mt-6 max-w-xl text-warm-ivory/80">{text}</p>
+    </div>
+    <div class="flex flex-col gap-4 sm:flex-row lg:col-span-5 lg:flex-col xl:flex-row lg:justify-end">
+      <a href={`/${locale}/services/#contact`} class="btn btn-ivory whitespace-nowrap">{ctaLabel}</a>
+      <a href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noopener" class="btn btn-line-ivory whitespace-nowrap">{whatsappLabel}</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -24 48 48" width="96" height="96" fill="none" stroke="#1E3D35" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" xmlns:c2pa="http://c2pa.org/manifest">
+<title>NOVERA icon design</title>
+<path d="M-18,-10L-18,-18L-10,-18"/>
+<path d="M10,-18L18,-18L18,-10"/>
+<path d="M18,10L18,18L10,18"/>
+<path d="M-10,18L-18,18L-18,10"/>
+<circle cx="0" cy="0" r="9"/>
+<path d="M-3,0L3,0"/>
+<path d="M0,3L0,-3"/>
+</svg>

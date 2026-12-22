@@ -41,9 +41,78 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 6rem; /* room for the sticky header */
+  -webkit-font-smoothing: antialiased;
 }
 
 body {
   background-color: #f3f0e9; /* warm-ivory */
   color: #262624; /* graphite */
+}
+
+::selection {
+  background-color: #c9bba5; /* sand */
+  color: #1e3d35;
+}
+
+/* ---------------------------------------------------------------------
+   SHARED STYLES (brand book v2: titles Medium, labels SemiBold spaced
+   capitals in bronze, only eucalyptus or ivory backgrounds)
+--------------------------------------------------------------------- */
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-content px-6 lg:px-10;
+  }
+  .section {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+  .title-xl {
+    @apply text-balance font-display text-[2.5rem] font-medium leading-[1.08] tracking-[-0.025em] md:text-5xl lg:text-[3.75rem];
+  }
+  .title-lg {
+    @apply text-balance font-display text-[2rem] font-medium leading-[1.12] tracking-[-0.02em] md:text-[2.75rem];
+  }
+  .title-md {
+    @apply font-display text-xl font-semibold leading-snug tracking-[-0.01em] md:text-[1.375rem];
+  }
+  .lead {
+    @apply text-pretty text-lg leading-relaxed;
+  }
+  .label {
+    @apply font-display text-xs font-semibold uppercase tracking-[0.18em] text-bronze;
+  }
+  .btn {
+    @apply inline-flex min-h-[3.25rem] items-center justify-center rounded px-7 py-3 text-center font-display text-[0.9375rem] font-semibold transition-colors;
+  }
+  .btn-green {
+    @apply bg-deep-eucalyptus text-warm-ivory hover:bg-graphite;
+  }
+  .btn-ivory {
+    @apply bg-warm-ivory text-deep-eucalyptus hover:bg-sand;
+  }
+  .btn-line-ivory {
+    @apply border border-warm-ivory/35 text-warm-ivory hover:border-warm-ivory;
+  }
+  .btn-line-green {
+    @apply border border-deep-eucalyptus/35 text-deep-eucalyptus hover:border-deep-eucalyptus;
+  }
+  .link {
+    @apply font-semibold underline decoration-bronze decoration-2 underline-offset-[6px] transition-colors hover:decoration-current;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #a47b4f;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
 }

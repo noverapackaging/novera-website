@@ -128,5 +128,62 @@
         "description": "Serigrafia, doratura, laccatura, personalizzazione: prodotti bespoke all'immagine del tuo marchio."
       }
     ]
+  },
+  "proof": [
+    {
+      "figure": "12 anni",
+      "label": "e oltre nel packaging di vino e spirits"
+    },
+    {
+      "figure": "1",
+      "label": "solo interlocutore, dal preventivo alla consegna"
+    },
+    {
+      "figure": "4",
+      "label": "lingue: italiano, francese, inglese, spagnolo"
+    },
+    {
+      "figure": "48 ore",
+      "label": "per rispondere alla tua richiesta"
+    }
+  ],
+  "products": {
+    "heading": "Dalla bottiglia alla capsula, un insieme coerente.",
+    "intro": "Vetro, chiusura, capsula e decorazione scelti insieme, perché ogni pezzo si adatti agli altri.",
+    "linkLabel": "Vedi i servizi"
+  },
+  "reassurance": {
+    "heading": "Piccolo produttore o grande marchio, la stessa cura.",
+    "intro": "Stai lanciando la tua prima bottiglia o una serie limitata? Hai accesso agli stessi produttori riconosciuti, con un progetto alla tua scala.",
+    "items": [
+      {
+        "title": "Provi prima di impegnarti",
+        "description": "Ricevi i campioni da testare sulla tua linea prima di passare l'ordine."
+      },
+      {
+        "title": "Parti senza costi di stampo",
+        "description": "I modelli standard dei nostri partner sono disponibili senza costi di attrezzaggio. Il su misura può arrivare dopo."
+      },
+      {
+        "title": "Ordini quanto ti serve",
+        "description": "Le piccole serie sono possibili: le capsule standard, per esempio, si consegnano a cartone, senza pallet completo."
+      },
+      {
+        "title": "Sai cosa aspettarti",
+        "description": "La proposta è chiara dall'inizio, con prezzi e tempi."
+      }
+    ]
+  },
+  "founder": {
+    "heading": "Il tuo interlocutore sono io.",
+    "paragraphs": [
+      "Dietro ogni bottiglia riuscita c'è una filiera di produttori da conoscere e coordinare. È il mio mestiere da oltre dodici anni.",
+      "Dalla prima telefonata alla consegna parli sempre con la stessa persona: qualcuno che conosce il tuo progetto e ne risponde."
+    ],
+    "linkLabel": "Scopri di più"
+  },
+  "closing": {
+    "heading": "Raccontami il tuo progetto.",
+    "text": "Un'idea, uno schizzo o un capitolato completo: va bene qualsiasi punto di partenza. Ti rispondo entro 48 ore."
   }
 }

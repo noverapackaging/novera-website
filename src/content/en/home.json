@@ -128,5 +128,62 @@
         "description": "Screen printing, gilding, lacquering, customization: bespoke products true to your brand."
       }
     ]
+  },
+  "proof": [
+    {
+      "figure": "12 years",
+      "label": "and more in wine and spirits packaging"
+    },
+    {
+      "figure": "1",
+      "label": "point of contact, from quote to delivery"
+    },
+    {
+      "figure": "4",
+      "label": "languages: English, French, Italian, Spanish"
+    },
+    {
+      "figure": "48 h",
+      "label": "to answer your request"
+    }
+  ],
+  "products": {
+    "heading": "From bottle to capsule, one coherent whole.",
+    "intro": "Glass, closure, capsule and decoration chosen together, so that every piece fits the others.",
+    "linkLabel": "See our services"
+  },
+  "reassurance": {
+    "heading": "Small producer or major brand, the same high standard.",
+    "intro": "Launching your first bottle or a limited run? You get access to the same recognised manufacturers, with a project at your scale.",
+    "items": [
+      {
+        "title": "Test before you commit",
+        "description": "You receive samples to try on your own line before placing an order."
+      },
+      {
+        "title": "Start with no mould costs",
+        "description": "Our partners' standard models are available with no tooling costs. Bespoke can come later."
+      },
+      {
+        "title": "Order what you need",
+        "description": "Small runs are possible: standard capsules, for example, ship by the carton, with no full pallet required."
+      },
+      {
+        "title": "Know what to expect",
+        "description": "Your proposal is clear from the start, prices and lead times included."
+      }
+    ]
+  },
+  "founder": {
+    "heading": "Your point of contact is me.",
+    "paragraphs": [
+      "Behind every successful bottle there is a chain of manufacturers to know and coordinate. That has been my work for more than twelve years.",
+      "From the first call to delivery you speak to the same person: someone who knows your project and answers for it."
+    ],
+    "linkLabel": "Read more"
+  },
+  "closing": {
+    "heading": "Tell me about your project.",
+    "text": "An idea, a sketch or a full specification: any starting point is a good one. I reply within 48 hours."
   }
 }

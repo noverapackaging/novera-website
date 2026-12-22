@@ -166,12 +166,24 @@ https://www.noverapackaging.com : da pubblicare lo stesso giorno in cui si colle
 **Indirizzo**: Lione è solo la sede legale, lì non c'è nessuno a ricevere. Ovunque compaia va indicata
 come "sede legale", con "incontri su appuntamento". Non scrivere "sud della Francia" (scelta di Andrea).
 
+## 6 bis. Nuova impostazione grafica (22/12/2026)
+
+- Il sito segue il **brand book v2** (`08 Marketing/Brand/NOVERA_Brand_Book.pdf` su iCloud): titoli Medium,
+  fondi solo verde o avorio, logo mai sotto 120 px, una sola firma per zona.
+- **Logo**: `novera-wordmark.svg` ora è la versione vettoriale (cartella `Logos vectorisés`). Quella di prima
+  usciva in Helvetica. Non rimettere il file della cartella `Logos`.
+- **Icone di marca** in `public/images/icons/` (dalla cartella `Icônes`).
+- **Home**: cifre chiave, prodotti con foto, sezione per i piccoli produttori, Andrea, metodo, settori, invito finale.
+  I valori e MATERIALS · DESIGN · SOLUTIONS sono passati nella pagina "Chi siamo" (testi sempre in `home.json`).
+- **Servizi**: dettagli tecnici e tre livelli (standard, personalizzato, stampo) presi dalla presentazione PDF.
+- **Modulo**: dopo l'invio si arriva su `/<lingua>/thanks/`, nella lingua del cliente.
+- Stili comuni (titoli, pulsanti, link) in `src/styles/global.css`.
+
 ## 7. Pubblicare e collegare il dominio (passo per passo)
 
 1. **Pulizia e pubblicazione** (Terminale):
    ```bash
    cd ~/novera-website
-   git rm public/fonts/Satoshi-*.woff2      # vecchio carattere, non più usato
    npm run build                            # deve finire con "Complete!"
    git add -A
    git commit -m "Sito v3: Manrope, come lavoriamo, A propos, note legali, WhatsApp"

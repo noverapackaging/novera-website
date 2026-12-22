@@ -13,15 +13,17 @@ const { currentLocale, currentPath, label } = Astro.props;
   {
     LOCALES.map((locale, i) => (
       <>
-        {i > 0 && <span class="text-sand" aria-hidden="true">/</span>}
+        
         <a
           href={swapLocale(currentPath, locale)}
           class:list={[
             'px-1.5 py-1 uppercase tracking-wide transition-colors',
             locale === currentLocale
-              ? 'text-bronze font-medium'
+              ? 'font-semibold text-warm-ivory underline decoration-bronze decoration-2 underline-offset-[6px]'
               : 'text-warm-ivory/70 hover:text-warm-ivory',
           ]}
+          hreflang={locale}
+          aria-label={LOCALE_LABELS[locale]}
           aria-current={locale === currentLocale ? 'true' : undefined}
         >
           {locale}

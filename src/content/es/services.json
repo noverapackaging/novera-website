@@ -29,31 +29,59 @@
         "title": "Vidrio",
         "description": "Componentes de vidrio: botellas y frascos, formatos estándar o a medida.",
         "image": "/images/family-glass.jpg",
-        "imageAlt": "Botellas de vidrio incandescentes recién formadas en una línea de producción de vidrio"
+        "imageAlt": "Botellas de vidrio incandescentes recién formadas en una línea de producción de vidrio",
+        "points": [
+          "Formas clásicas o con carácter, de la miniatura al litro",
+          "Vidrio extrablanco, blanco o tintado",
+          "Boca para corcho o de rosca",
+          "Tarros entregados con sus tapas"
+        ],
+        "icon": "/images/icons/glass.svg"
       },
       {
         "title": "Tapones",
         "description": "Tapones y sistemas de cierre: bartops, cabezas de madera, de rosca, vertedores, reductores.",
         "image": "/images/family-closures.jpg",
-        "imageAlt": "Botella de destilado en vidrio transparente cerrada con un tapón de cabeza de madera, sobre fondo negro"
+        "imageAlt": "Botella de destilado en vidrio transparente cerrada con un tapón de cabeza de madera, sobre fondo negro",
+        "points": [
+          "Cabezas de madera, sintéticas o de aluminio",
+          "Vástagos de corcho microaglomerado o sintéticos",
+          "Tapones vertedores y tapones de rosca",
+          "Ajuste comprobado en tu boca de botella"
+        ],
+        "icon": "/images/icons/closures.svg"
       },
       {
         "title": "Cápsulas",
         "description": "Cápsulas de PVC termorretráctiles y sobretapas, para un acabado limpio.",
         "image": "/images/family-capsules.jpg",
-        "imageAlt": "Cuellos de botellas de vino con cápsulas rojas, sobre fondo negro"
+        "imageAlt": "Cuellos de botellas de vino con cápsulas rojas, sobre fondo negro",
+        "points": [
+          "PVC transparente o tintado, al diámetro de tu cuello",
+          "Apertura fácil con lengüeta",
+          "Sobrecápsulas para cubrir un tapón de cabeza",
+          "Referencias estándar entregadas por cajas"
+        ],
+        "icon": "/images/icons/capsules.svg"
       },
       {
         "title": "Diseño y decoración",
         "description": "Serigrafía, dorado, lacado, personalización: productos bespoke fieles a tu marca.",
         "image": "/images/family-decoration.jpg",
-        "imageAlt": "Frasco dorado con decoración en relieve y tapón trabajado, junto a un estuche de piel"
+        "imageAlt": "Frasco dorado con decoración en relieve y tapón trabajado, junto a un estuche de piel",
+        "points": [
+          "Lacado, serigrafía y dorado",
+          "Grabado en el vidrio",
+          "Logo grabado con láser en el tapón",
+          "Color de cápsula a medida"
+        ],
+        "icon": "/images/icons/design.svg"
       }
     ]
   },
   "contact": {
     "heading": "¿Un proyecto de packaging? Hablemos.",
-    "description": "¿Una pregunta, un briefing, una solicitud de presupuesto? Escribidnos, nuestro equipo responde en un plazo de 48 horas.",
+    "description": "¿Una pregunta, un briefing, una solicitud de presupuesto? Escríbeme y te respondo en 48 horas.",
     "formLabels": {
       "name": "Nombre",
       "company": "Empresa",
@@ -61,9 +89,28 @@
       "message": "Mensaje",
       "submit": "Enviar"
     },
-    "successMessage": "Gracias, vuestro mensaje ha sido enviado.",
+    "successMessage": "Gracias, tu mensaje ha sido enviado.",
     "privacyNotice": "Al enviar este formulario, aceptas que NOVERA utilice tus datos para responder a tu solicitud.",
     "privacyLinkLabel": "Política de privacidad",
-    "privacyHref": "/es/legal/#privacy"
+    "privacyHref": "/es/legal/#privacy",
+    "directHeading": "¿Prefieres hablarlo de viva voz?",
+    "thanksText": "He recibido tu solicitud y te respondo en 48 horas. Andrea Brondi"
+  },
+  "options": {
+    "heading": "Estándar o a medida, según tu proyecto",
+    "items": [
+      {
+        "title": "Modelos estándar",
+        "description": "Modelos probados, disponibles en nuestros socios, sin costes de utillaje. El punto de partida más sencillo."
+      },
+      {
+        "title": "Personalización",
+        "description": "A partir de una base existente: color, decoración, grabado, acabado del tapón o de la cápsula."
+      },
+      {
+        "title": "Molde a medida",
+        "description": "Una forma que solo te pertenece a ti: estudio, planos y molde propio, desarrollados con el fabricante."
+      }
+    ]
   }
 }

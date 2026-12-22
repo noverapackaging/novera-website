@@ -24,7 +24,7 @@ export default {
         body: ['Manrope', 'sans-serif'],
       },
       maxWidth: {
-        content: '1200px',
+        content: '1320px',
       },
     },
   },

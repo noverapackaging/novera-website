@@ -29,31 +29,59 @@
         "title": "Vetro",
         "description": "Componenti vetro: bottiglie e flaconi, formati standard o su misura.",
         "image": "/images/family-glass.jpg",
-        "imageAlt": "Bottiglie di vetro incandescenti appena formate su una linea di produzione in vetreria"
+        "imageAlt": "Bottiglie di vetro incandescenti appena formate su una linea di produzione in vetreria",
+        "points": [
+          "Forme classiche o di carattere, dalla mignon al litro",
+          "Vetro extrabianco, bianco o colorato",
+          "Imboccatura per sughero o a vite",
+          "Vasi e vasetti consegnati con le loro capsule"
+        ],
+        "icon": "/images/icons/glass.svg"
       },
       {
         "title": "Tappi",
         "description": "Tappi e sistemi di chiusura: bartop, teste in legno, a vite, versatori, riduttori.",
         "image": "/images/family-closures.jpg",
-        "imageAlt": "Bottiglia da spirits in vetro trasparente chiusa da un tappo con testa in legno, su fondo nero"
+        "imageAlt": "Bottiglia da spirits in vetro trasparente chiusa da un tappo con testa in legno, su fondo nero",
+        "points": [
+          "Teste in legno, sintetico o alluminio",
+          "Gambi in sughero microagglomerato o sintetico",
+          "Tappi versatori e capsule a vite",
+          "Compatibilità verificata sulla tua imboccatura"
+        ],
+        "icon": "/images/icons/closures.svg"
       },
       {
         "title": "Capsule",
         "description": "Capsule PVC termoretraibili e sovratappi, per una finitura netta.",
         "image": "/images/family-capsules.jpg",
-        "imageAlt": "Colli di bottiglie di vino con capsule rosse, su fondo nero"
+        "imageAlt": "Colli di bottiglie di vino con capsule rosse, su fondo nero",
+        "points": [
+          "PVC trasparente o colorato, sul diametro del tuo collo",
+          "Apertura facile con linguetta",
+          "Sovracapsule per coprire un tappo a testa",
+          "Referenze standard consegnate a cartone"
+        ],
+        "icon": "/images/icons/capsules.svg"
       },
       {
         "title": "Design & décor",
         "description": "Serigrafia, doratura, laccatura, personalizzazione: prodotti bespoke all'immagine del tuo marchio.",
         "image": "/images/family-decoration.jpg",
-        "imageAlt": "Flacone dorato con decoro in rilievo e tappo lavorato, accanto a un cofanetto in pelle"
+        "imageAlt": "Flacone dorato con decoro in rilievo e tappo lavorato, accanto a un cofanetto in pelle",
+        "points": [
+          "Laccatura, serigrafia e doratura",
+          "Incisione nel vetro",
+          "Logo inciso al laser sul tappo",
+          "Colore della capsula su misura"
+        ],
+        "icon": "/images/icons/design.svg"
       }
     ]
   },
   "contact": {
     "heading": "Un progetto di packaging? Parliamone.",
-    "description": "Una domanda, un capitolato, una richiesta di preventivo? Scriveteci, il nostro team risponde entro 48 ore.",
+    "description": "Una domanda, un capitolato, una richiesta di preventivo? Scrivimi, ti rispondo entro 48 ore.",
     "formLabels": {
       "name": "Nome",
       "company": "Azienda",
@@ -64,6 +92,25 @@
     "successMessage": "Grazie, il tuo messaggio è stato inviato.",
     "privacyNotice": "Inviando questo modulo, accetti che NOVERA utilizzi i tuoi dati per rispondere alla tua richiesta.",
     "privacyLinkLabel": "Informativa sulla privacy",
-    "privacyHref": "/it/legal/#privacy"
+    "privacyHref": "/it/legal/#privacy",
+    "directHeading": "Preferisci parlarne a voce?",
+    "thanksText": "Ho ricevuto la tua richiesta e ti rispondo entro 48 ore. Andrea Brondi"
+  },
+  "options": {
+    "heading": "Standard o su misura, secondo il tuo progetto",
+    "items": [
+      {
+        "title": "Modelli standard",
+        "description": "Modelli collaudati, disponibili presso i nostri partner, senza costi di attrezzaggio. Il punto di partenza più semplice."
+      },
+      {
+        "title": "Personalizzazione",
+        "description": "Partendo da una base esistente: colore, decorazione, incisione, finitura del tappo o della capsula."
+      },
+      {
+        "title": "Stampo su misura",
+        "description": "Una forma che appartiene solo a te: studio, disegni e stampo dedicato, sviluppati con il produttore."
+      }
+    ]
   }
 }
