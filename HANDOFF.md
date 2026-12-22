@@ -45,7 +45,7 @@ sitemap, Open Graph), pagina 404 e pagina di ringraziamento.
   Pexels: uso commerciale libero, attribuzione non obbligatoria). Hanno sostituito le
   immagini generate con l'IA a novembre 2026. Fonti, per ritrovarle o riscaricarle:
   - `family-glass.jpg` — Pexels 36423801 (bottiglie incandescenti in vetreria)
-  - `family-closures.jpg` — Pexels 19183843 (due bottiglie con tappi a testa legno)
+  - `family-closures.jpg` — Pexels 7253621 (bottiglia da whisky, tappo a testa legno)
   - `family-capsules.jpg` — Unsplash photo-1554230561-b04b0394d4ef (capsule rosse)
   - `family-decoration.jpg` — Unsplash photo-1770301410072-f6ef6dad65b2 (flacone dorato)
   - `sector-spirits.jpg` — Unsplash photo-1777791374532-f2ac42bc6ac9 (scaffale rum)
