@@ -163,8 +163,8 @@ direttore della pubblicazione Andrea Brondi, pubblicazione fatta da Andrea quand
 `SITE_URL` (astro.config.mjs) e `robots.txt` puntano già al dominio definitivo
 https://www.noverapackaging.com : da pubblicare lo stesso giorno in cui si collega il dominio.
 
-**Indirizzo**: Lione è solo la sede legale, lì non c'è nessuno a ricevere. L'indirizzo completo compare
-solo nelle note legali; nel piè di pagina e in "Chi siamo" si scrive "Sud della Francia, su appuntamento".
+**Indirizzo**: Lione è solo la sede legale, lì non c'è nessuno a ricevere. Ovunque compaia va indicata
+come "sede legale", con "incontri su appuntamento". Non scrivere "sud della Francia" (scelta di Andrea).
 
 ## 7. Pubblicare e collegare il dominio (passo per passo)
 
