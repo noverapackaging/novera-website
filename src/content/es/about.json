@@ -10,7 +10,7 @@
   "paragraphs": [
     "Más de doce años en el packaging de vinos, espirituosos y gourmet me han enseñado una cosa: detrás de cada botella lograda hay una cadena de fabricantes que hay que conocer y coordinar.",
     "Fundé NOVERA para ofrecer a las marcas, desde las destilerías artesanales hasta las casas consolidadas, un único interlocutor que conoce a los vidrieros y fabricantes europeos y orquesta por ellas cada etapa, desde la elección del modelo hasta la entrega.",
-    "Trabajo en francés, italiano, inglés y español con clientes en Francia, Italia, Suiza, el Caribe y América Latina."
+    "Trabajo en francés, italiano, inglés y español con clientes en Francia, Italia, Suiza, Estados Unidos, el Caribe y América Latina."
   ],
   "facts": [
     {
@@ -23,7 +23,11 @@
     },
     {
       "label": "Mercados",
-      "value": "Francia, Italia, Suiza, Caribe, América Latina"
+      "value": "Francia, Italia, Suiza, Estados Unidos, Caribe, América Latina"
+    },
+    {
+      "label": "Teléfono",
+      "value": "+33 7 81 99 32 48 (Francia) · +1 (305) 954-6828 (EE. UU.)"
     }
   ],
   "ctaLabel": "Hablemos de tu proyecto"

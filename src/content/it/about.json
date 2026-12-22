@@ -10,7 +10,7 @@
   "paragraphs": [
     "Oltre dodici anni nel packaging di vino, spirits e gourmet mi hanno insegnato una cosa: dietro ogni bottiglia riuscita c'è una filiera di produttori che bisogna conoscere e coordinare.",
     "Ho fondato NOVERA per offrire ai marchi, dalle distillerie artigianali alle case affermate, un unico interlocutore che conosce i vetrai e i produttori europei e orchestra per loro ogni passaggio, dalla scelta del modello alla consegna.",
-    "Lavoro in francese, italiano, inglese e spagnolo con clienti in Francia, Italia, Svizzera, nei Caraibi e in America Latina."
+    "Lavoro in francese, italiano, inglese e spagnolo con clienti in Francia, Italia, Svizzera, negli Stati Uniti, nei Caraibi e in America Latina."
   ],
   "facts": [
     {
@@ -23,7 +23,11 @@
     },
     {
       "label": "Mercati",
-      "value": "Francia, Italia, Svizzera, Caraibi, America Latina"
+      "value": "Francia, Italia, Svizzera, Stati Uniti, Caraibi, America Latina"
+    },
+    {
+      "label": "Telefono",
+      "value": "+33 7 81 99 32 48 (Francia) · +1 (305) 954-6828 (USA)"
     }
   ],
   "ctaLabel": "Parliamo del tuo progetto"

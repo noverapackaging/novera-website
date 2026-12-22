@@ -149,7 +149,9 @@ type Item = { title: string; description: string };
         <p class="mt-9 font-display text-lg font-semibold text-deep-eucalyptus">{about.name}</p>
         <p class="text-graphite/75">{about.role}, NOVERA Packaging</p>
         <div class="mt-7 flex flex-wrap items-center gap-x-8 gap-y-4">
-          <a href={`tel:${footer.phones[0].replace(/[^+\d]/g, '')}`} class="link text-deep-eucalyptus">{footer.phones[0]}</a>
+          {footer.phones.map((phone: string) => (
+            <a href={`tel:${phone.replace(/[^+\d]/g, '')}`} class="link whitespace-nowrap text-deep-eucalyptus">{phone}</a>
+          ))}
           <a href={`/${lang}/about/`} class="link text-deep-eucalyptus">{home.founder.linkLabel}</a>
         </div>
       </div>
