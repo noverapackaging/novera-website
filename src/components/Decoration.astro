@@ -53,9 +53,12 @@ const flutes = Array.from({ length: 11 }, (_, i) => `M${105 + i * 15} 520V580`).
           <path pathLength="1" d="M152 164H208" />
         </g>
         <g class="stopper">
-          <rect x="137" y="50" width="86" height="60" rx="6" fill="#C9BBA5" />
-          <circle cx="180" cy="80" r="17" stroke="#1E3D35" stroke-width="1.5" />
-          <path d="M171 85A9 9 0 0 1 189 85M180 68V72M170 72L172.500 75M190 72L187.500 75M168 88H192" stroke="#1E3D35" stroke-width="1.5" />
+          {/* Conical head: wider at the top, tapering to the neck ring */}
+          <path d="M146 55Q180 51 214 55Q222 56 220.500 64L211.500 106Q210.500 111 205 111H155Q149.500 111 148.500 106L139.500 64Q138 56 146 55Z" fill="#C9BBA5" />
+          <g transform="translate(180 81) scale(0.88) translate(-180 -80)" stroke="#1E3D35" stroke-width="1.6">
+            <circle cx="180" cy="80" r="17" />
+            <path d="M171 85A9 9 0 0 1 189 85M180 68V72M170 72L172.500 75M190 72L187.500 75M168 88H192" />
+          </g>
         </g>
       </svg>
     </div>
