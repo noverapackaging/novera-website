@@ -81,7 +81,7 @@
   },
   "contact": {
     "heading": "¿Un proyecto de packaging? Hablemos.",
-    "description": "¿Una pregunta, un briefing, una solicitud de presupuesto? Escríbeme y te respondo en 48 horas.",
+    "description": "¿Una pregunta, un briefing, una solicitud de presupuesto? Escríbeme y te respondo en 24 horas.",
     "formLabels": {
       "name": "Nombre",
       "company": "Empresa",
@@ -94,7 +94,7 @@
     "privacyLinkLabel": "Política de privacidad",
     "privacyHref": "/es/legal/#privacy",
     "directHeading": "¿Prefieres hablarlo de viva voz?",
-    "thanksText": "He recibido tu solicitud y te respondo en 48 horas. Andrea Brondi"
+    "thanksText": "He recibido tu solicitud y te respondo en 24 horas. Andrea Brondi"
   },
   "options": {
     "heading": "Estándar o a medida, según tu proyecto",

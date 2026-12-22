@@ -81,7 +81,7 @@
   },
   "contact": {
     "heading": "A packaging project? Let's talk.",
-    "description": "A question, a brief, a quote request? Write to me and I will reply within 48 hours.",
+    "description": "A question, a brief, a quote request? Write to me and I will reply within 24 hours.",
     "formLabels": {
       "name": "Name",
       "company": "Company",
@@ -94,7 +94,7 @@
     "privacyLinkLabel": "Privacy policy",
     "privacyHref": "/en/legal/#privacy",
     "directHeading": "Would you rather talk it through?",
-    "thanksText": "I have received your request and will reply within 48 hours. Andrea Brondi"
+    "thanksText": "I have received your request and will reply within 24 hours. Andrea Brondi"
   },
   "options": {
     "heading": "Standard or bespoke, depending on your project",

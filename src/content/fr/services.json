@@ -81,7 +81,7 @@
   },
   "contact": {
     "heading": "Un projet de packaging ? Parlons-en.",
-    "description": "Une question, un cahier des charges, un besoin de devis ? Écrivez-moi, je vous réponds sous 48 h.",
+    "description": "Une question, un cahier des charges, un besoin de devis ? Écrivez-moi, je vous réponds sous 24 h.",
     "formLabels": {
       "name": "Nom",
       "company": "Société",
@@ -94,7 +94,7 @@
     "privacyLinkLabel": "Politique de confidentialité",
     "privacyHref": "/fr/legal/#privacy",
     "directHeading": "Préférez-vous en parler de vive voix ?",
-    "thanksText": "J'ai bien reçu votre demande et je vous réponds sous 48 h. Andrea Brondi"
+    "thanksText": "J'ai bien reçu votre demande et je vous réponds sous 24 h. Andrea Brondi"
   },
   "options": {
     "heading": "Standard ou sur mesure, selon votre projet",

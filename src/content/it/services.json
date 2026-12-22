@@ -81,7 +81,7 @@
   },
   "contact": {
     "heading": "Un progetto di packaging? Parliamone.",
-    "description": "Una domanda, un capitolato, una richiesta di preventivo? Scrivimi, ti rispondo entro 48 ore.",
+    "description": "Una domanda, un capitolato, una richiesta di preventivo? Scrivimi, ti rispondo entro 24 ore.",
     "formLabels": {
       "name": "Nome",
       "company": "Azienda",
@@ -94,7 +94,7 @@
     "privacyLinkLabel": "Informativa sulla privacy",
     "privacyHref": "/it/legal/#privacy",
     "directHeading": "Preferisci parlarne a voce?",
-    "thanksText": "Ho ricevuto la tua richiesta e ti rispondo entro 48 ore. Andrea Brondi"
+    "thanksText": "Ho ricevuto la tua richiesta e ti rispondo entro 24 ore. Andrea Brondi"
   },
   "options": {
     "heading": "Standard o su misura, secondo il tuo progetto",

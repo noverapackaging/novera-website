@@ -143,7 +143,7 @@
       "label": "lingue: italiano, francese, inglese, spagnolo"
     },
     {
-      "figure": "48 ore",
+      "figure": "24 ore",
       "label": "per rispondere alla tua richiesta"
     }
   ],
@@ -184,6 +184,6 @@
   },
   "closing": {
     "heading": "Raccontami il tuo progetto.",
-    "text": "Un'idea, uno schizzo o un capitolato completo: va bene qualsiasi punto di partenza. Ti rispondo entro 48 ore."
+    "text": "Un'idea, uno schizzo o un capitolato completo: va bene qualsiasi punto di partenza. Ti rispondo entro 24 ore."
   }
 }
