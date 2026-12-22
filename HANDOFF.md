@@ -44,8 +44,7 @@ sitemap, Open Graph), pagina 404 e pagina di ringraziamento.
 - Le altre otto sono **foto vere da banche immagini gratuite** (licenza Unsplash e
   Pexels: uso commerciale libero, attribuzione non obbligatoria). Hanno sostituito le
   immagini generate con l'IA a novembre 2026. Fonti, per ritrovarle o riscaricarle:
-  - `family-glass.jpg` — Unsplash photo-1709660274785-eff6978c2e77 (bottiglie da spirits quadrate, vuote).
-    Alternativa con linea e persone: Pexels 10039997
+  - `family-glass.jpg` — Unsplash photo-1575651955683-a65b032c5081 (bottiglie da spirits vuote su una linea, ritagliata e specchiata)
   - `family-closures.jpg` — foto fornita da Andrea il 22/12/2026 (tappo testa legno inciso, 1600×900).
     Alternativa libera: Pexels 7253621
   - `family-capsules.jpg` — Unsplash photo-1554230561-b04b0394d4ef (capsule rosse)

@@ -29,7 +29,7 @@
         "title": "Vidrio",
         "description": "Componentes de vidrio: botellas y frascos, formatos estándar o a medida.",
         "image": "/images/family-glass.jpg",
-        "imageAlt": "Botellas cuadradas para destilados en vidrio transparente grueso, vacías y alineadas en filas",
+        "imageAlt": "Botellas para destilados en vidrio transparente, vacías, en una línea de producción",
         "points": [
           "Formas clásicas o con carácter, de la miniatura al litro",
           "Vidrio extrablanco, blanco o tintado",
@@ -37,7 +37,7 @@
           "Tarros entregados con sus tapas"
         ],
         "icon": "/images/icons/glass.svg",
-        "imagePosition": "60% 55%"
+        "imagePosition": "30% 45%"
       },
       {
         "title": "Tapones",

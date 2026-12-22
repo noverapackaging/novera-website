@@ -29,7 +29,7 @@
         "title": "Verre",
         "description": "Composants verre : bouteilles et flacons, formats standard ou sur-mesure.",
         "image": "/images/family-glass.jpg",
-        "imageAlt": "Bouteilles à spiritueux carrées en verre transparent épais, vides et alignées en rangs",
+        "imageAlt": "Bouteilles à spiritueux en verre transparent, vides, sur une ligne de production",
         "points": [
           "Formes classiques ou de caractère, de la mignonnette au litre",
           "Verre extra-blanc, blanc ou teinté",
@@ -37,7 +37,7 @@
           "Pots et bocaux livrés avec leurs capsules"
         ],
         "icon": "/images/icons/glass.svg",
-        "imagePosition": "60% 55%"
+        "imagePosition": "30% 45%"
       },
       {
         "title": "Bouchons",
