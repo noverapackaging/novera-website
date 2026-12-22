@@ -1,0 +1,30 @@
+{
+  "seoTitle": "About · Andrea Brondi, founder of NOVERA",
+  "seoDescription": "Andrea Brondi founded NOVERA to give spirits, wine and gourmet food houses a single point of contact for their packaging.",
+  "eyebrow": "About",
+  "heading": "One point of contact, from the first sample to delivery.",
+  "name": "Andrea Brondi",
+  "role": "Founder",
+  "photo": "/images/andrea-brondi.jpg",
+  "photoAlt": "Andrea Brondi, founder of NOVERA",
+  "paragraphs": [
+    "More than twelve years in wine, spirits and gourmet food packaging have taught me one thing: behind every successful bottle there is a chain of manufacturers that you need to know and coordinate.",
+    "I founded NOVERA to give brands, from craft distilleries to established houses, a single point of contact who knows Europe's glassmakers and manufacturers and orchestrates every step for them, from choosing the model to delivery.",
+    "From the south of France, I work in French, Italian, English and Spanish with clients in France, Italy, Switzerland, the Caribbean and Latin America."
+  ],
+  "facts": [
+    {
+      "label": "Based in",
+      "value": "South of France, meetings by appointment"
+    },
+    {
+      "label": "Languages",
+      "value": "French, Italian, English, Spanish"
+    },
+    {
+      "label": "Markets",
+      "value": "France, Italy, Switzerland, the Caribbean, Latin America"
+    }
+  ],
+  "ctaLabel": "Let's talk about your project"
+}

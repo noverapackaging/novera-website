@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
 
-Sitemap: https://sensational-salamander-a5f064.netlify.app/sitemap-index.xml
+Sitemap: https://www.noverapackaging.com/sitemap-index.xml

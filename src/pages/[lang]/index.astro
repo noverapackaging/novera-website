@@ -34,12 +34,24 @@ const footer = await getPageContent(lang, 'footer');
         <p class="mt-6 max-w-xl text-lg leading-relaxed text-graphite/80">
           {home.hero.intro}
         </p>
-        <a
-          href={home.hero.ctaHref}
-          class="mt-9 inline-flex items-center rounded-md bg-deep-eucalyptus px-7 py-3.5 font-display text-sm uppercase tracking-wide text-warm-ivory transition-colors hover:bg-sage"
-        >
-          {home.hero.ctaLabel}
-        </a>
+        <div class="mt-9 flex flex-wrap items-center gap-4">
+          <a
+            href={home.hero.ctaHref}
+            class="inline-flex items-center rounded-md bg-deep-eucalyptus px-7 py-3.5 font-display text-sm uppercase tracking-wide text-warm-ivory transition-colors hover:bg-sage"
+          >
+            {home.hero.ctaLabel}
+          </a>
+          {home.hero.secondaryCtaHref && (
+            <a
+              href={home.hero.secondaryCtaHref}
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center rounded-md border border-deep-eucalyptus/40 px-6 py-3.5 font-display text-sm text-deep-eucalyptus transition-colors hover:border-bronze hover:text-bronze"
+            >
+              {home.hero.secondaryCtaLabel}
+            </a>
+          )}
+        </div>
       </div>
       <div class="overflow-hidden rounded-lg">
         <img
@@ -70,6 +82,27 @@ const footer = await getPageContent(lang, 'footer');
       </div>
     </div>
   </section>
+
+  <!-- How we work: 5 steps -->
+  {home.howWeWork && (
+    <section class="border-t border-sand/40 bg-warm-ivory">
+      <div class="mx-auto max-w-content px-6 py-20">
+        <h2 class="font-display text-2xl text-deep-eucalyptus">{home.howWeWork.heading}</h2>
+        <p class="mt-3 max-w-2xl text-base leading-relaxed text-graphite/80">{home.howWeWork.intro}</p>
+        <ol class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+          {
+            home.howWeWork.items.map((step: { title: string; description: string }, i: number) => (
+              <li class="border-t-2 border-bronze pt-5">
+                <p class="font-display text-xs uppercase tracking-[0.2em] text-bronze">{String(i + 1).padStart(2, '0')}</p>
+                <p class="mt-2 font-display text-lg text-deep-eucalyptus">{step.title}</p>
+                <p class="mt-3 text-sm leading-relaxed text-graphite/80">{step.description}</p>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+  )}
 
   <!-- Values -->
   <section class="bg-deep-eucalyptus text-warm-ivory">
@@ -102,7 +135,7 @@ const footer = await getPageContent(lang, 'footer');
     />
     <div class="absolute inset-0 bg-deep-eucalyptus/70" aria-hidden="true"></div>
     <div class="relative mx-auto max-w-content px-6 py-24 text-center">
-      <p class="mx-auto max-w-2xl font-display text-xl italic leading-relaxed text-warm-ivory md:text-2xl">
+      <p class="mx-auto max-w-2xl font-display text-xl leading-relaxed text-warm-ivory md:text-2xl">
         {home.story.text}
       </p>
     </div>

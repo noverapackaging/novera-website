@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LOCALES, type Locale } from '../../i18n/locales';
+import { getPageContent } from '../../i18n/content';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params as { lang: Locale };
+
+const about = await getPageContent(lang, 'about');
+const site = await getPageContent(lang, 'site');
+const footer = await getPageContent(lang, 'footer');
+// Photo: put the file in /public/images/ (e.g. andrea-brondi.jpg, portrait 4:5)
+// and write its path in "photo" in src/content/<lang>/about.json.
+// While "photo" is empty, a neutral NVR emblem card is shown instead.
+---
+
+<BaseLayout
+  locale={lang}
+  path="about/"
+  seoTitle={about.seoTitle}
+  seoDescription={about.seoDescription}
+  site={site}
+  footer={footer}
+>
+  <section class="bg-warm-ivory">
+    <div class="mx-auto grid max-w-content items-start gap-12 px-6 py-16 md:grid-cols-5 md:py-24">
+      <div class="md:col-span-2">
+        {about.photo ? (
+          <>
+            <img
+              src={about.photo}
+              alt={about.photoAlt}
+              class="aspect-[4/5] w-full rounded-lg object-cover"
+              width="480"
+              height="600"
+            />
+            <p class="mt-5 font-display text-lg text-deep-eucalyptus">{about.name}</p>
+            <p class="text-sm uppercase tracking-[0.15em] text-bronze">{about.role}</p>
+          </>
+        ) : (
+          <div class="flex items-center gap-5 border-l-2 border-bronze pl-6 md:mt-16">
+            <img src="/images/favicon.svg" alt="" aria-hidden="true" class="h-16 w-16" width="64" height="64" />
+            <div>
+              <p class="font-display text-xl text-deep-eucalyptus">{about.name}</p>
+              <p class="text-sm uppercase tracking-[0.15em] text-bronze">{about.role}</p>
+            </div>
+          </div>
+        )}
+      </div>
+
+      <div class="md:col-span-3">
+        <p class="font-display text-sm uppercase tracking-[0.2em] text-bronze">{about.eyebrow}</p>
+        <h1 class="mt-5 font-display text-3xl leading-tight text-deep-eucalyptus md:text-4xl">{about.heading}</h1>
+        <div class="mt-8 space-y-5 text-lg leading-relaxed text-graphite/85">
+          {about.paragraphs.map((p: string) => <p>{p}</p>)}
+        </div>
+
+        <dl class="mt-10 grid gap-6 border-t border-sand/60 pt-8 sm:grid-cols-3">
+          {
+            about.facts.map((f: { label: string; value: string }) => (
+              <div>
+                <dt class="text-xs uppercase tracking-[0.15em] text-bronze">{f.label}</dt>
+                <dd class="mt-2 text-sm leading-relaxed text-graphite">{f.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+
+        <div class="mt-10 flex flex-wrap items-center gap-4">
+          <a
+            href={`/${lang}/services/#contact`}
+            class="inline-flex items-center rounded-md bg-deep-eucalyptus px-7 py-3.5 font-display text-sm uppercase tracking-wide text-warm-ivory transition-colors hover:bg-sage"
+          >
+            {about.ctaLabel}
+          </a>
+          <a
+            href={`https://wa.me/${site.whatsappNumber}`}
+            target="_blank"
+            rel="noopener"
+            class="inline-flex items-center rounded-md border border-deep-eucalyptus/40 px-6 py-3.5 font-display text-sm text-deep-eucalyptus transition-colors hover:border-bronze hover:text-bronze"
+          >
+            {site.whatsappLabel}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

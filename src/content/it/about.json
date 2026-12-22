@@ -1,0 +1,30 @@
+{
+  "seoTitle": "Chi siamo · Andrea Brondi, fondatore di NOVERA",
+  "seoDescription": "Andrea Brondi ha fondato NOVERA per offrire a spirits, vino e gourmet un unico interlocutore per il packaging.",
+  "eyebrow": "Chi siamo",
+  "heading": "Un solo interlocutore, dal primo campione alla consegna.",
+  "name": "Andrea Brondi",
+  "role": "Fondatore",
+  "photo": "/images/andrea-brondi.jpg",
+  "photoAlt": "Andrea Brondi, fondatore di NOVERA",
+  "paragraphs": [
+    "Oltre dodici anni nel packaging di vino, spirits e gourmet mi hanno insegnato una cosa: dietro ogni bottiglia riuscita c'è una filiera di produttori che bisogna conoscere e coordinare.",
+    "Ho fondato NOVERA per offrire ai marchi, dalle distillerie artigianali alle case affermate, un unico interlocutore che conosce i vetrai e i produttori europei e orchestra per loro ogni passaggio, dalla scelta del modello alla consegna.",
+    "Dal sud della Francia lavoro in francese, italiano, inglese e spagnolo con clienti in Francia, Italia, Svizzera, nei Caraibi e in America Latina."
+  ],
+  "facts": [
+    {
+      "label": "Base",
+      "value": "Sud della Francia, incontri su appuntamento"
+    },
+    {
+      "label": "Lingue",
+      "value": "Francese, italiano, inglese, spagnolo"
+    },
+    {
+      "label": "Mercati",
+      "value": "Francia, Italia, Svizzera, Caraibi, America Latina"
+    }
+  ],
+  "ctaLabel": "Parliamo del tuo progetto"
+}

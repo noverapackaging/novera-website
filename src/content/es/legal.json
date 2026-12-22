@@ -1,0 +1,87 @@
+{
+  "seoTitle": "Aviso legal y privacidad · NOVERA",
+  "seoDescription": "Aviso legal del sitio NOVERA y política de privacidad.",
+  "heading": "Aviso legal y privacidad",
+  "updated": "Última actualización: diciembre de 2026",
+  "sections": [
+    {
+      "id": "mentions",
+      "title": "Aviso legal",
+      "blocks": [
+        {
+          "title": "Editor del sitio",
+          "lines": [
+            "NOVERA SAS, sociedad por acciones simplificada de derecho francés con capital social de 20.000 €",
+            "Domicilio social: 30 Avenue Maréchal Foch, Bureau 3, 69006 Lyon, Francia",
+            "El domicilio social es una dirección administrativa y no recibe visitas: las reuniones se realizan con cita previa.",
+            "RCS Lyon 993 491 729, NIF intracomunitario FR43993491729",
+            "Contacto: contact@noverapackaging.com, +33 7 81 99 32 48"
+          ]
+        },
+        {
+          "title": "Director de la publicación",
+          "lines": [
+            "Andrea Brondi"
+          ]
+        },
+        {
+          "title": "Alojamiento",
+          "lines": [
+            "Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, Estados Unidos",
+            "www.netlify.com"
+          ]
+        },
+        {
+          "title": "Propiedad intelectual",
+          "lines": [
+            "Los textos, el logotipo y la marca NOVERA son propiedad de NOVERA SAS. Queda prohibida cualquier reproducción sin autorización por escrito.",
+            "Algunas fotografías proceden de los bancos de imágenes Unsplash y Pexels y se utilizan conforme a sus licencias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Política de privacidad",
+      "blocks": [
+        {
+          "title": "Datos recogidos",
+          "lines": [
+            "A través del formulario de contacto: nombre, empresa, correo electrónico y mensaje. No se recoge nada sin tu conocimiento."
+          ]
+        },
+        {
+          "title": "Finalidad y base jurídica",
+          "lines": [
+            "Responder a tu solicitud y, en su caso, enviarte una oferta. Base jurídica: medidas precontractuales adoptadas a petición tuya e interés legítimo de NOVERA en responder a las solicitudes recibidas."
+          ]
+        },
+        {
+          "title": "Destinatarios",
+          "lines": [
+            "Tus datos se destinan únicamente a NOVERA y nunca se venden. Pasan por nuestros proveedores técnicos: Netlify (alojamiento del sitio y recepción del formulario, adherido al Marco de Privacidad de Datos UE Estados Unidos) y Microsoft (correo electrónico)."
+          ]
+        },
+        {
+          "title": "Conservación",
+          "lines": [
+            "Tres años desde nuestro último intercambio, salvo relación comercial en curso."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "lines": [
+            "Este sitio no utiliza cookies publicitarias ni herramientas de medición de audiencia. Las tipografías se alojan en el propio sitio."
+          ]
+        },
+        {
+          "title": "Tus derechos",
+          "lines": [
+            "Tienes derecho de acceso, rectificación, supresión, oposición, limitación y portabilidad. Escribe a contact@noverapackaging.com.",
+            "También puedes presentar una reclamación ante la CNIL, la autoridad francesa de protección de datos (www.cnil.fr)."
+          ]
+        }
+      ]
+    }
+  ]
+}

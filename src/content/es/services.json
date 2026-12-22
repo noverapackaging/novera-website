@@ -3,7 +3,7 @@
   "seoDescription": "De la especificación a la entrega: sourcing, diseño y logística. Un único partner para todo tu packaging premium.",
   "hero": {
     "heading": "Nuestros servicios",
-    "intro": "Te acompañamos de principio a fin, desde la definición de la necesidad hasta la entrega — un único partner para todo tu packaging."
+    "intro": "Te acompañamos de principio a fin, desde la definición de la necesidad hasta la entrega: un único partner para todo tu packaging."
   },
   "process": {
     "heading": "De la fuente a la solución",
@@ -61,6 +61,9 @@
       "message": "Mensaje",
       "submit": "Enviar"
     },
-    "successMessage": "Gracias, vuestro mensaje ha sido enviado."
+    "successMessage": "Gracias, vuestro mensaje ha sido enviado.",
+    "privacyNotice": "Al enviar este formulario, aceptas que NOVERA utilice tus datos para responder a tu solicitud.",
+    "privacyLinkLabel": "Política de privacidad",
+    "privacyHref": "/es/legal/#privacy"
   }
 }

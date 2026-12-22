@@ -2,20 +2,22 @@
   "seoTitle": "NOVERA · Packaging premium para espirituosos, vino y gourmet",
   "seoDescription": "Partner de sourcing y suministro en packaging premium: vidrio, tapones, cápsulas. Conectamos tu marca con los mejores fabricantes europeos.",
   "hero": {
-    "eyebrow": "NOVERA",
+    "eyebrow": "Sourcing and Supply Partner",
     "headline": "El packaging que eleva tu marca.",
-    "intro": "NOVERA es tu partner de sourcing y suministro en packaging premium. Conectamos las marcas de espirituosos, vino y gourmet con los mejores vidrieros y fabricantes europeos.",
-    "ctaLabel": "Contáctanos",
+    "intro": "Botellas, tapones y cápsulas para espirituosos, vino y gourmet. Conocemos a los mejores vidrieros y fabricantes europeos y orquestamos cada etapa por ti: un único interlocutor, desde la elección del modelo hasta la entrega.",
+    "ctaLabel": "Solicitar muestras",
     "ctaHref": "/es/services/#contact",
     "image": "/images/hero-bottle.jpg",
-    "imageAlt": "Botella de vidrio a la salida del horno, entre las llamas de la vidriería"
+    "imageAlt": "Botella de vidrio a la salida del horno, entre las llamas de la vidriería",
+    "secondaryCtaLabel": "Descargar nuestra presentación (PDF, en francés)",
+    "secondaryCtaHref": "/docs/NOVERA_Presentation_FR.pdf"
   },
   "whatWeDo": {
     "heading": "MATERIALS · DESIGN · SOLUTIONS",
     "items": [
       {
         "label": "MATERIALS",
-        "description": "La materia es nuestro punto de origen. De la arena nace el vidrio, del vidrio la botella: dominamos esa cadena, del grano al producto acabado."
+        "description": "La materia es nuestro punto de origen. De la arena nace el vidrio, del vidrio la botella: conocemos esa cadena y la orquestamos por ti, del grano al producto acabado."
       },
       {
         "label": "DESIGN",
@@ -24,6 +26,32 @@
       {
         "label": "SOLUTIONS",
         "description": "Sourcing, diseño, logística: cubrimos toda la cadena, y tú tratas con un único interlocutor para todo tu packaging."
+      }
+    ]
+  },
+  "howWeWork": {
+    "heading": "Cómo trabajamos",
+    "intro": "Varios fabricantes, cantidades adaptadas a tu actividad, un único interlocutor desde la primera muestra hasta la entrega.",
+    "items": [
+      {
+        "title": "Brief",
+        "description": "Nos describes tu producto, volúmenes, presupuesto y plazos. Hacemos las preguntas técnicas adecuadas: boca, cierre, llenado, decoración."
+      },
+      {
+        "title": "Selección",
+        "description": "Comparamos los modelos estándar de varios vidrieros y fabricantes, o lanzamos un diseño a medida. Recibes una propuesta clara, con precios y plazos."
+      },
+      {
+        "title": "Muestras y pruebas",
+        "description": "Muestras, fichas técnicas y pruebas de impresión: cada detalle se aprueba contigo antes de producir."
+      },
+      {
+        "title": "Producción",
+        "description": "Hacemos los pedidos a cada fabricante y seguimos la producción hasta la salida de fábrica."
+      },
+      {
+        "title": "Entrega",
+        "description": "Entrega en tus instalaciones o en las de tu embotellador, en una sola vez o según tu calendario."
       }
     ]
   },

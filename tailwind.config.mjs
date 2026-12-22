@@ -19,13 +19,9 @@ export default {
         sage: '#6E7F69',
       },
       fontFamily: {
-        // Titles / logo — self-hosted Satoshi (see src/styles/global.css)
-        display: ['Satoshi', 'sans-serif'],
-        // Body copy — Mulish stands in for Avenir Next Pro (a paid font we
-        // don't have a license for yet). To switch to Avenir Next Pro once
-        // you buy a web license, see the single comment in
-        // src/styles/global.css marked "SWAP BODY FONT HERE".
-        body: ['Mulish', 'sans-serif'],
+        // Manrope everywhere (brand rule). Self-hosted, see src/styles/global.css
+        display: ['Manrope', 'sans-serif'],
+        body: ['Manrope', 'sans-serif'],
       },
       maxWidth: {
         content: '1200px',

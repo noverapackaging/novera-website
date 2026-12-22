@@ -3,8 +3,12 @@
   "nav": {
     "home": "Inicio",
     "services": "Servicios",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "about": "Quiénes somos",
+    "legal": "Aviso legal y privacidad"
   },
   "languageSwitcherLabel": "Idioma",
-  "skipToContent": "Ir al contenido"
+  "skipToContent": "Ir al contenido",
+  "whatsappLabel": "Escríbenos por WhatsApp",
+  "whatsappNumber": "33781993248"
 }

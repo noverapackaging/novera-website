@@ -2,8 +2,11 @@
 interface Props {
   labels: { name: string; company: string; email: string; message: string; submit: string };
   successMessage: string;
+  privacyNotice?: string;
+  privacyLinkLabel?: string;
+  privacyHref?: string;
 }
-const { labels, successMessage } = Astro.props;
+const { labels, successMessage, privacyNotice, privacyLinkLabel, privacyHref } = Astro.props;
 ---
 
 {/*
@@ -71,5 +74,10 @@ const { labels, successMessage } = Astro.props;
       {labels.submit}
     </button>
     <p class="sr-only">{successMessage}</p>
+    {privacyNotice && (
+      <p class="mt-4 text-xs leading-relaxed text-graphite/70">
+        {privacyNotice} <a href={privacyHref} class="underline decoration-bronze underline-offset-2 hover:text-bronze">{privacyLinkLabel}</a>
+      </p>
+    )}
   </div>
 </form>

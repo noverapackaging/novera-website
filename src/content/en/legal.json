@@ -1,0 +1,87 @@
+{
+  "seoTitle": "Legal notice and privacy · NOVERA",
+  "seoDescription": "Legal notice for the NOVERA website and privacy policy.",
+  "heading": "Legal notice and privacy",
+  "updated": "Last updated: December 2026",
+  "sections": [
+    {
+      "id": "mentions",
+      "title": "Legal notice",
+      "blocks": [
+        {
+          "title": "Publisher",
+          "lines": [
+            "NOVERA SAS, French simplified joint-stock company with a share capital of €20,000",
+            "Registered office: 30 Avenue Maréchal Foch, Bureau 3, 69006 Lyon, France",
+            "The registered office is an administrative address and does not receive visitors: meetings are by appointment.",
+            "Lyon Trade and Companies Register 993 491 729, EU VAT number FR43993491729",
+            "Contact: contact@noverapackaging.com, +33 7 81 99 32 48"
+          ]
+        },
+        {
+          "title": "Publication director",
+          "lines": [
+            "Andrea Brondi"
+          ]
+        },
+        {
+          "title": "Hosting",
+          "lines": [
+            "Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, United States",
+            "www.netlify.com"
+          ]
+        },
+        {
+          "title": "Intellectual property",
+          "lines": [
+            "The texts, logo and NOVERA brand are the property of NOVERA SAS. Any reproduction without written permission is prohibited.",
+            "Some photographs come from the Unsplash and Pexels image libraries and are used under their licences."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy policy",
+      "blocks": [
+        {
+          "title": "Data collected",
+          "lines": [
+            "Through the contact form: name, company, email address and message. Nothing is collected without your knowledge."
+          ]
+        },
+        {
+          "title": "Purpose and legal basis",
+          "lines": [
+            "To answer your request and, where relevant, send you an offer. Legal basis: pre-contractual steps taken at your request and NOVERA's legitimate interest in answering the requests it receives."
+          ]
+        },
+        {
+          "title": "Recipients",
+          "lines": [
+            "Your data is intended for NOVERA only and is never sold. It passes through our technical providers: Netlify (website hosting and form handling, a participant in the EU-U.S. Data Privacy Framework) and Microsoft (email)."
+          ]
+        },
+        {
+          "title": "Retention",
+          "lines": [
+            "Three years from our last exchange, unless a business relationship is ongoing."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "lines": [
+            "This website uses no advertising cookies and no audience measurement tool. Fonts are hosted on the website itself."
+          ]
+        },
+        {
+          "title": "Your rights",
+          "lines": [
+            "You have the right to access, rectify, erase, object, restrict and port your data. Write to contact@noverapackaging.com.",
+            "You may also lodge a complaint with the French data protection authority, the CNIL (www.cnil.fr)."
+          ]
+        }
+      ]
+    }
+  ]
+}

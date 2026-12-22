@@ -2,20 +2,22 @@
   "seoTitle": "NOVERA · Packaging premium per spirits, vino e gourmet",
   "seoDescription": "Sourcing & supply partner nel packaging premium: vetro, tappi, capsule. Colleghiamo il tuo marchio ai migliori produttori europei.",
   "hero": {
-    "eyebrow": "NOVERA",
+    "eyebrow": "Sourcing and Supply Partner",
     "headline": "Il packaging che valorizza il tuo marchio.",
-    "intro": "NOVERA è il tuo sourcing & supply partner nel packaging premium. Colleghiamo i marchi di spirits, vino e gourmet ai migliori vetrai e produttori europei.",
-    "ctaLabel": "Contattaci",
+    "intro": "Bottiglie, tappi e capsule per spirits, vino e gourmet. Conosciamo i migliori vetrai e produttori europei e orchestriamo ogni passaggio per te: un solo interlocutore, dalla scelta del modello alla consegna.",
+    "ctaLabel": "Richiedi campioni",
     "ctaHref": "/it/services/#contact",
     "image": "/images/hero-bottle.jpg",
-    "imageAlt": "Bottiglia di vetro all'uscita dal forno, tra le fiamme della vetreria"
+    "imageAlt": "Bottiglia di vetro all'uscita dal forno, tra le fiamme della vetreria",
+    "secondaryCtaLabel": "Scarica la presentazione (PDF, in francese)",
+    "secondaryCtaHref": "/docs/NOVERA_Presentation_FR.pdf"
   },
   "whatWeDo": {
     "heading": "MATERIALS · DESIGN · SOLUTIONS",
     "items": [
       {
         "label": "MATERIALS",
-        "description": "La materia è il nostro punto d'origine. Dalla sabbia nasce il vetro, dal vetro la bottiglia: governiamo questa filiera, dal granello al prodotto finito."
+        "description": "La materia è il nostro punto d'origine. Dalla sabbia nasce il vetro, dal vetro la bottiglia: conosciamo questa filiera e la orchestriamo per te, dal granello al prodotto finito."
       },
       {
         "label": "DESIGN",
@@ -24,6 +26,32 @@
       {
         "label": "SOLUTIONS",
         "description": "Sourcing, design, logistica: copriamo tutta la filiera, e tu hai un unico interlocutore per tutto il packaging."
+      }
+    ]
+  },
+  "howWeWork": {
+    "heading": "Come lavoriamo",
+    "intro": "Più produttori, quantità adatte alla tua attività, un solo interlocutore dal primo campione alla consegna.",
+    "items": [
+      {
+        "title": "Brief",
+        "description": "Ci descrivi il prodotto, i volumi, il budget e i tempi. Facciamo le domande tecniche giuste: imboccatura, chiusura, riempimento, decorazione."
+      },
+      {
+        "title": "Selezione",
+        "description": "Confrontiamo i modelli standard di più vetrerie e produttori, oppure avviamo un progetto su misura. Ricevi una proposta chiara, con prezzi e tempi."
+      },
+      {
+        "title": "Campioni e bozze",
+        "description": "Campioni, schede tecniche e bozze di stampa: ogni dettaglio è approvato con te prima della produzione."
+      },
+      {
+        "title": "Produzione",
+        "description": "Passiamo gli ordini a ciascun produttore e seguiamo la produzione fino all'uscita dallo stabilimento."
+      },
+      {
+        "title": "Consegna",
+        "description": "Consegna da te o dal tuo imbottigliatore, in un'unica volta o secondo il tuo calendario."
       }
     ]
   },

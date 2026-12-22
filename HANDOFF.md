@@ -137,3 +137,57 @@ Netlify fa il resto.
   Mulish come sostituto gratuito di Avenir Next Pro, con un commento
   `>>> SWAP BODY FONT HERE <<<` che spiega come cambiarlo se compri la licenza.
 - `src/pages/[lang]/` — le due pagine. `astro.config.mjs` — lingue e indirizzo del sito.
+
+---
+
+## 6. Aggiornamento del 21/12/2026 (fatto con Claude, in locale, non ancora pubblicato)
+
+- **Carattere unico Manrope** (regola di marca dell'11/11/2026), ospitato sul sito in `public/fonts/`.
+  Tolto il collegamento a Google Fonts (privacy). I file Satoshi in `public/fonts/` non sono più usati
+  e si possono cancellare.
+- **Home**: sottotitolo "Sourcing and Supply Partner", nuova promessa, due pulsanti
+  (richiesta campioni, presentazione PDF), nuova sezione "Comment nous travaillons" in 5 passi.
+  Corretto "nous maîtrisons" in "nous connaissons et orchestrons" nelle 4 lingue. Niente corsivo.
+- **Nuove pagine**: `/<lingua>/about/` (presentazione di Andrea, testi in `about.json`) e
+  `/<lingua>/legal/` (mentions légales e privacy, testi in `legal.json`).
+  La foto di Andrea è `public/images/andrea-brondi.jpg` (1016×1270), indicata nel campo `photo` di
+  `about.json` (4 lingue); se il campo è vuoto compare l'emblema NVR.
+- **Piè di pagina**: capitale 20 000 €, link a "À propos" e alle note legali.
+- **Pulsante WhatsApp** fisso in basso a destra (numero in `site.json`).
+- **Modulo contatti**: frase sulla privacy con link alla pagina legale.
+- **Presentazione** scaricabile: `public/docs/NOVERA_Presentation_FR.pdf`.
+- Il pannello `/admin` (Decap) non è stato aggiornato per i nuovi campi: resta comunque non attivo.
+
+Decisioni del 22/12/2026: foto di Andrea inserita nella pagina "Chi siamo",
+direttore della pubblicazione Andrea Brondi, pubblicazione fatta da Andrea quando decide.
+`SITE_URL` (astro.config.mjs) e `robots.txt` puntano già al dominio definitivo
+https://www.noverapackaging.com : da pubblicare lo stesso giorno in cui si collega il dominio.
+
+**Indirizzo**: Lione è solo la sede legale, lì non c'è nessuno a ricevere. L'indirizzo completo compare
+solo nelle note legali; nel piè di pagina e in "Chi siamo" si scrive "Sud della Francia, su appuntamento".
+
+## 7. Pubblicare e collegare il dominio (passo per passo)
+
+1. **Pulizia e pubblicazione** (Terminale):
+   ```bash
+   cd ~/novera-website
+   git rm public/fonts/Satoshi-*.woff2      # vecchio carattere, non più usato
+   npm run build                            # deve finire con "Complete!"
+   git add -A
+   git commit -m "Sito v3: Manrope, come lavoriamo, A propos, note legali, WhatsApp"
+   git push
+   ```
+   Netlify ripubblica da solo in circa un minuto.
+2. **Netlify, nome leggibile**: Site configuration > Change site name (es. `novera-packaging`).
+3. **Netlify, dominio**: Domain management > Add a domain > `www.noverapackaging.com`
+   (Netlify aggiunge anche `noverapackaging.com`). Impostare `www` come dominio principale.
+4. **OVH, zona DNS di noverapackaging.com** (non cambiare i server DNS):
+   - `www` : record **CNAME** verso `<nome-del-sito>.netlify.app`
+   - `@` (dominio nudo): record **A** verso `75.2.60.5` (sostituisce l'eventuale A di OVH)
+   - **NON toccare** i record MX, TXT (SPF, verifica Microsoft), CNAME `autodiscover` e i DKIM
+     di Microsoft 365: servono alla posta @noverapackaging.com.
+5. **Attendere** la propagazione (fino a 24 ore). Netlify attiva da solo il certificato HTTPS.
+6. **Netlify, notifiche del modulo**: Site configuration > Notifications > Form submission
+   notifications > Email > contact@noverapackaging.com.
+7. **Controllo finale**: aprire https://www.noverapackaging.com/fr/ , provare il modulo contatti,
+   il pulsante WhatsApp, il PDF e le 4 lingue.

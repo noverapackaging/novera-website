@@ -2,20 +2,22 @@
   "seoTitle": "NOVERA · Premium packaging for spirits, wine and gourmet food",
   "seoDescription": "Premium packaging sourcing & supply partner: glass, closures, capsules. We connect your brand to the finest European manufacturers.",
   "hero": {
-    "eyebrow": "NOVERA",
+    "eyebrow": "Sourcing and Supply Partner",
     "headline": "Elevating brands through packaging.",
-    "intro": "NOVERA is your premium packaging sourcing & supply partner. We connect spirits, wine and gourmet food brands to the finest European glassmakers and manufacturers.",
-    "ctaLabel": "Get in touch",
+    "intro": "Bottles, closures and capsules for spirits, wine and gourmet food. We know Europe's finest glassmakers and manufacturers and orchestrate every step for you: one point of contact, from choosing the model to delivery.",
+    "ctaLabel": "Request samples",
     "ctaHref": "/en/services/#contact",
     "image": "/images/hero-bottle.jpg",
-    "imageAlt": "Glass bottle leaving the furnace, in the flames of the glassworks"
+    "imageAlt": "Glass bottle leaving the furnace, in the flames of the glassworks",
+    "secondaryCtaLabel": "Download our presentation (PDF, French)",
+    "secondaryCtaHref": "/docs/NOVERA_Presentation_FR.pdf"
   },
   "whatWeDo": {
     "heading": "MATERIALS · DESIGN · SOLUTIONS",
     "items": [
       {
         "label": "MATERIALS",
-        "description": "Material is where we start. From sand comes glass, from glass the bottle: we master that chain, from grain to finished product."
+        "description": "Material is where we start. From sand comes glass, from glass the bottle: we know that chain and orchestrate it for you, from grain to finished product."
       },
       {
         "label": "DESIGN",
@@ -24,6 +26,32 @@
       {
         "label": "SOLUTIONS",
         "description": "Sourcing, design, logistics: we cover the whole chain, so you deal with a single point of contact for all your packaging."
+      }
+    ]
+  },
+  "howWeWork": {
+    "heading": "How we work",
+    "intro": "Several manufacturers, quantities suited to your business, one point of contact from the first sample to delivery.",
+    "items": [
+      {
+        "title": "Brief",
+        "description": "You tell us about your product, volumes, budget and timeline. We ask the right technical questions: neck finish, closure, filling, decoration."
+      },
+      {
+        "title": "Selection",
+        "description": "We compare standard models from several glassmakers and manufacturers, or launch a bespoke design. You receive a clear proposal, prices and lead times included."
+      },
+      {
+        "title": "Samples and proofs",
+        "description": "Samples, technical sheets and artwork proofs: every detail is approved with you before production."
+      },
+      {
+        "title": "Production",
+        "description": "We place the orders with each manufacturer and follow production until it leaves the factory."
+      },
+      {
+        "title": "Delivery",
+        "description": "Delivered to you or to your bottler, in one go or on your own schedule."
       }
     ]
   },

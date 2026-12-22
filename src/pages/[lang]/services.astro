@@ -85,7 +85,7 @@ const footer = await getPageContent(lang, 'footer');
         <h2 class="font-display text-2xl text-deep-eucalyptus">{services.contact.heading}</h2>
         <p class="mt-3 text-sm leading-relaxed text-graphite/80">{services.contact.description}</p>
         <div class="mt-10">
-          <ContactForm labels={services.contact.formLabels} successMessage={services.contact.successMessage} />
+          <ContactForm labels={services.contact.formLabels} successMessage={services.contact.successMessage} privacyNotice={services.contact.privacyNotice} privacyLinkLabel={services.contact.privacyLinkLabel} privacyHref={services.contact.privacyHref} />
         </div>
       </div>
     </div>

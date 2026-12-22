@@ -3,7 +3,7 @@
   "seoDescription": "From specification to delivery: sourcing, design and logistics. A single partner for all your premium packaging.",
   "hero": {
     "heading": "Our services",
-    "intro": "We support you from end to end, from defining the brief through to delivery — a single partner for your entire packaging."
+    "intro": "We support you from end to end, from defining the brief through to delivery: a single partner for your entire packaging."
   },
   "process": {
     "heading": "From source to solution",
@@ -53,7 +53,7 @@
   },
   "contact": {
     "heading": "A packaging project? Let's talk.",
-    "description": "A question, a brief, a quote request? Write to us — our team replies within 48 hours.",
+    "description": "A question, a brief, a quote request? Write to us: our team replies within 48 hours.",
     "formLabels": {
       "name": "Name",
       "company": "Company",
@@ -61,6 +61,9 @@
       "message": "Message",
       "submit": "Send"
     },
-    "successMessage": "Thank you, your message has been sent."
+    "successMessage": "Thank you, your message has been sent.",
+    "privacyNotice": "By sending this form, you agree that NOVERA may use your data to answer your request.",
+    "privacyLinkLabel": "Privacy policy",
+    "privacyHref": "/en/legal/#privacy"
   }
 }

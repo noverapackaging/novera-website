@@ -12,7 +12,7 @@ interface Props {
     legal: { line1: string; line2: string; line3: string };
     copyright: string;
   };
-  nav: { home: string; services: string; contact: string };
+  nav: { home: string; services: string; about: string; contact: string; legal: string };
 }
 const { locale, footer, nav } = Astro.props;
 const copyright = footer.copyright.replace('{year}', String(new Date().getFullYear()));
@@ -40,6 +40,8 @@ const copyright = footer.copyright.replace('{year}', String(new Date().getFullYe
       <nav aria-label={nav.home} class="flex flex-col gap-2">
         <a href={`/${locale}/`} class="hover:text-bronze">{nav.home}</a>
         <a href={`/${locale}/services/`} class="hover:text-bronze">{nav.services}</a>
+        <a href={`/${locale}/about/`} class="hover:text-bronze">{nav.about}</a>
+        <a href={`/${locale}/legal/`} class="hover:text-bronze">{nav.legal}</a>
       </nav>
     </div>
   </div>
@@ -47,7 +49,7 @@ const copyright = footer.copyright.replace('{year}', String(new Date().getFullYe
   <div class="border-t border-warm-ivory/10">
     <div class="mx-auto flex max-w-content flex-col gap-1 px-6 py-6 text-xs text-warm-ivory/60 md:flex-row md:items-center md:justify-between">
       <p>{copyright}</p>
-      <p>{footer.legal.line1} — {footer.legal.line2} — {footer.legal.line3}</p>
+      <p>{footer.legal.line1} · {footer.legal.line2} · {footer.legal.line3}</p>
     </div>
   </div>
 </footer>

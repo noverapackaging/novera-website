@@ -2,20 +2,22 @@
   "seoTitle": "NOVERA · Packaging premium pour spiritueux, vin et épicerie fine",
   "seoDescription": "Sourcing & supply partner en packaging premium : verre, bouchons, capsules. Nous relions votre marque aux meilleurs fabricants européens.",
   "hero": {
-    "eyebrow": "NOVERA",
+    "eyebrow": "Sourcing and Supply Partner",
     "headline": "Le packaging qui élève votre marque.",
-    "intro": "NOVERA est votre sourcing & supply partner en packaging premium. Nous relions les marques de spiritueux, vin et épicerie fine aux meilleurs verriers et fabricants européens.",
-    "ctaLabel": "Nous contacter",
+    "intro": "Bouteilles, bouchons et capsules pour les spiritueux, le vin et l'épicerie fine. Nous connaissons les meilleurs verriers et fabricants européens et orchestrons chaque étape pour vous : un seul interlocuteur, du choix du modèle à la livraison.",
+    "ctaLabel": "Demander des échantillons",
     "ctaHref": "/fr/services/#contact",
     "image": "/images/hero-bottle.jpg",
-    "imageAlt": "Bouteille en verre à la sortie du four, dans les flammes de l'atelier verrier"
+    "imageAlt": "Bouteille en verre à la sortie du four, dans les flammes de l'atelier verrier",
+    "secondaryCtaLabel": "Télécharger notre présentation (PDF)",
+    "secondaryCtaHref": "/docs/NOVERA_Presentation_FR.pdf"
   },
   "whatWeDo": {
     "heading": "MATERIALS · DESIGN · SOLUTIONS",
     "items": [
       {
         "label": "MATERIALS",
-        "description": "La matière est notre point d'origine. Du sable naît le verre, du verre naît la bouteille : nous maîtrisons cette chaîne, du grain au produit fini."
+        "description": "La matière est notre point d'origine. Du sable naît le verre, du verre naît la bouteille : nous connaissons cette chaîne et nous l'orchestrons pour vous, du grain au produit fini."
       },
       {
         "label": "DESIGN",
@@ -24,6 +26,32 @@
       {
         "label": "SOLUTIONS",
         "description": "Sourcing, design, logistique : nous couvrons toute la chaîne, et vous n'avez qu'un seul interlocuteur pour tout votre packaging."
+      }
+    ]
+  },
+  "howWeWork": {
+    "heading": "Comment nous travaillons",
+    "intro": "Plusieurs fabricants, des quantités adaptées à votre activité, un seul interlocuteur du premier échantillon à la livraison.",
+    "items": [
+      {
+        "title": "Brief",
+        "description": "Vous nous décrivez votre produit, vos volumes, votre budget et votre calendrier. Nous posons les bonnes questions techniques : col, bouchage, remplissage, décor."
+      },
+      {
+        "title": "Sélection",
+        "description": "Nous comparons les modèles standard de plusieurs verriers et fabricants, ou nous lançons un sur-mesure. Vous recevez une proposition claire, prix et délais compris."
+      },
+      {
+        "title": "Échantillons et BAT",
+        "description": "Échantillons, fiches techniques et BAT : chaque détail est validé avec vous avant la production."
+      },
+      {
+        "title": "Production",
+        "description": "Nous passons les commandes chez chaque fabricant et suivons la production jusqu'au départ usine."
+      },
+      {
+        "title": "Livraison",
+        "description": "Livraison chez vous ou chez votre embouteilleur, en une seule fois ou selon votre calendrier."
       }
     ]
   },
