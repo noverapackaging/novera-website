@@ -83,3 +83,25 @@ const { locale, labels, privacyNotice, privacyLinkLabel, privacyHref } = Astro.p
     )}
   </div>
 </form>
+
+<script>
+  // Netlify answers a classic POST with the action page of the first form it
+  // detected (the English one), so the thanks page came back in English.
+  // Send the form in the background, then open the thanks page of the page's
+  // own language. Without JavaScript the plain POST still works.
+  document.querySelectorAll<HTMLFormElement>('form[name="contact"]').forEach((form) => {
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      if (button) button.disabled = true;
+      try {
+        const body = new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString();
+        const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+        if (!res.ok) throw new Error(String(res.status));
+        window.location.href = form.getAttribute('action') || '/';
+      } catch {
+        form.submit();
+      }
+    });
+  });
+</script>
