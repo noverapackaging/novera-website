@@ -1,10 +1,10 @@
 {
-  "seoTitle": "NOVERA · Packaging premium para espirituosos, vino y gourmet",
+  "seoTitle": "NOVERA · Packaging premium para espirituosos, gourmet y vino",
   "seoDescription": "Partner de sourcing y suministro en packaging premium: vidrio, tapones, cápsulas. Conectamos tu marca con los mejores fabricantes europeos.",
   "hero": {
     "eyebrow": "Sourcing and Supply Partner",
     "headline": "El packaging que eleva tu marca.",
-    "intro": "Botellas, tapones y cápsulas para espirituosos, vino y gourmet. Conocemos a los mejores vidrieros y fabricantes europeos y orquestamos cada etapa por ti: un único interlocutor, desde la elección del modelo hasta la entrega.",
+    "intro": "Botellas, tapones y cápsulas para espirituosos, gourmet y vino. Conocemos a los mejores vidrieros y fabricantes europeos y orquestamos cada etapa por ti: un único interlocutor, desde la elección del modelo hasta la entrega.",
     "ctaLabel": "Solicitar muestras",
     "ctaHref": "/es/services/#contact",
     "image": "/images/hero-bottle.jpg",
@@ -95,16 +95,16 @@
         "imageAlt": "Botellas de ron y destilados alineadas en un estante retroiluminado"
       },
       {
-        "name": "Vino",
-        "description": "Botellas, tapones y cápsulas para bodegas y cuvées que merecen una firma propia.",
-        "image": "/images/sector-wine.jpg",
-        "imageAlt": "Botellas de vino tumbadas en una bodega, vistas desde los corchos"
-      },
-      {
         "name": "Gourmet",
         "description": "Botellas, tarros y frascos de vidrio para delicatessen y productos de alta gama.",
         "image": "/images/sector-food.jpg",
         "imageAlt": "Tarro de vidrio lleno de miel, con cordel al cuello y miel que gotea"
+      },
+      {
+        "name": "Vino",
+        "description": "Botellas, tapones y cápsulas para bodegas y cuvées que merecen una firma propia.",
+        "image": "/images/sector-wine.jpg",
+        "imageAlt": "Botellas de vino tumbadas en una bodega, vistas desde los corchos"
       }
     ]
   },

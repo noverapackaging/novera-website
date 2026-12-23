@@ -1,10 +1,10 @@
 {
-  "seoTitle": "NOVERA · Packaging premium pour spiritueux, vin et épicerie fine",
+  "seoTitle": "NOVERA · Packaging premium pour spiritueux, épicerie fine et vin",
   "seoDescription": "Sourcing & supply partner en packaging premium : verre, bouchons, capsules. Nous relions votre marque aux meilleurs fabricants européens.",
   "hero": {
     "eyebrow": "Sourcing and Supply Partner",
     "headline": "Le packaging qui élève votre marque.",
-    "intro": "Bouteilles, bouchons et capsules pour les spiritueux, le vin et l'épicerie fine. Nous connaissons les meilleurs verriers et fabricants européens et orchestrons chaque étape pour vous : un seul interlocuteur, du choix du modèle à la livraison.",
+    "intro": "Bouteilles, bouchons et capsules pour les spiritueux, l'épicerie fine et le vin. Nous connaissons les meilleurs verriers et fabricants européens et orchestrons chaque étape pour vous : un seul interlocuteur, du choix du modèle à la livraison.",
     "ctaLabel": "Demander des échantillons",
     "ctaHref": "/fr/services/#contact",
     "image": "/images/hero-bottle.jpg",
@@ -95,16 +95,16 @@
         "imageAlt": "Bouteilles de rhum et de spiritueux alignées sur une étagère rétroéclairée"
       },
       {
-        "name": "Vin",
-        "description": "Bouteilles, bouchons et capsules pour les caves et les cuvées qui méritent une signature à part.",
-        "image": "/images/sector-wine.jpg",
-        "imageAlt": "Bouteilles de vin couchées en cave, vues côté bouchons de liège"
-      },
-      {
         "name": "Épicerie fine",
         "description": "Bouteilles, bocaux et flacons en verre pour les produits gourmets.",
         "image": "/images/sector-food.jpg",
         "imageAlt": "Pot en verre rempli de miel, ficelle au col et filet de miel qui coule"
+      },
+      {
+        "name": "Vin",
+        "description": "Bouteilles, bouchons et capsules pour les caves et les cuvées qui méritent une signature à part.",
+        "image": "/images/sector-wine.jpg",
+        "imageAlt": "Bouteilles de vin couchées en cave, vues côté bouchons de liège"
       }
     ]
   },

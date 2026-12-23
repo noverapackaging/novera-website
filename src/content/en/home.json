@@ -1,10 +1,10 @@
 {
-  "seoTitle": "NOVERA · Premium packaging for spirits, wine and gourmet food",
+  "seoTitle": "NOVERA · Premium packaging for spirits, gourmet food and wine",
   "seoDescription": "Premium packaging sourcing & supply partner: glass, closures, capsules. We connect your brand to the finest European manufacturers.",
   "hero": {
     "eyebrow": "Sourcing and Supply Partner",
     "headline": "Elevating brands through packaging.",
-    "intro": "Bottles, closures and capsules for spirits, wine and gourmet food. We know Europe's finest glassmakers and manufacturers and orchestrate every step for you: one point of contact, from choosing the model to delivery.",
+    "intro": "Bottles, closures and capsules for spirits, gourmet food and wine. We know Europe's finest glassmakers and manufacturers and orchestrate every step for you: one point of contact, from choosing the model to delivery.",
     "ctaLabel": "Request samples",
     "ctaHref": "/en/services/#contact",
     "image": "/images/hero-bottle.jpg",
@@ -95,16 +95,16 @@
         "imageAlt": "Bottles of rum and spirits lined up on a backlit shelf"
       },
       {
-        "name": "Wine",
-        "description": "Bottles, closures and capsules for wineries and for cuvées that deserve a signature of their own.",
-        "image": "/images/sector-wine.jpg",
-        "imageAlt": "Wine bottles laid down in a cellar, seen from the cork end"
-      },
-      {
         "name": "Gourmet food",
         "description": "Glass containers for fine food and gourmet products.",
         "image": "/images/sector-food.jpg",
         "imageAlt": "Glass jar filled with honey, twine around the neck and honey dripping in"
+      },
+      {
+        "name": "Wine",
+        "description": "Bottles, closures and capsules for wineries and for cuvées that deserve a signature of their own.",
+        "image": "/images/sector-wine.jpg",
+        "imageAlt": "Wine bottles laid down in a cellar, seen from the cork end"
       }
     ]
   },

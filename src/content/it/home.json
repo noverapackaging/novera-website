@@ -1,10 +1,10 @@
 {
-  "seoTitle": "NOVERA · Packaging premium per spirits, vino e gourmet",
+  "seoTitle": "NOVERA · Packaging premium per spirits, gourmet e vino",
   "seoDescription": "Sourcing & supply partner nel packaging premium: vetro, tappi, capsule. Colleghiamo il tuo marchio ai migliori produttori europei.",
   "hero": {
     "eyebrow": "Sourcing and Supply Partner",
     "headline": "Il packaging che valorizza il tuo marchio.",
-    "intro": "Bottiglie, tappi e capsule per spirits, vino e gourmet. Conosciamo i migliori vetrai e produttori europei e orchestriamo ogni passaggio per te: un solo interlocutore, dalla scelta del modello alla consegna.",
+    "intro": "Bottiglie, tappi e capsule per spirits, gourmet e vino. Conosciamo i migliori vetrai e produttori europei e orchestriamo ogni passaggio per te: un solo interlocutore, dalla scelta del modello alla consegna.",
     "ctaLabel": "Richiedi campioni",
     "ctaHref": "/it/services/#contact",
     "image": "/images/hero-bottle.jpg",
@@ -95,16 +95,16 @@
         "imageAlt": "Bottiglie di rum e spirits allineate su uno scaffale retroilluminato"
       },
       {
-        "name": "Vino",
-        "description": "Bottiglie, tappi e capsule per le cantine e per le cuvée che meritano una firma tutta loro.",
-        "image": "/images/sector-wine.jpg",
-        "imageAlt": "Bottiglie di vino coricate in cantina, viste dal lato dei tappi in sughero"
-      },
-      {
         "name": "Gourmet",
         "description": "Bottiglie, vasetti e flaconi in vetro per i prodotti di alta gamma.",
         "image": "/images/sector-food.jpg",
         "imageAlt": "Barattolo di vetro pieno di miele, con spago al collo e miele che cola"
+      },
+      {
+        "name": "Vino",
+        "description": "Bottiglie, tappi e capsule per le cantine e per le cuvée che meritano una firma tutta loro.",
+        "image": "/images/sector-wine.jpg",
+        "imageAlt": "Bottiglie di vino coricate in cantina, viste dal lato dei tappi in sughero"
       }
     ]
   },
