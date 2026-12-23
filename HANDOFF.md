@@ -207,4 +207,4 @@ come "sede legale", con "incontri su appuntamento". Non scrivere "sud della Fran
 7. **Controllo finale**: aprire https://www.noverapackaging.com/fr/ , provare il modulo contatti,
    il pulsante WhatsApp, il PDF e le 4 lingue.
 
-> **Pulsante WhatsApp:** sta a `bottom-[4.5rem]` (BaseLayout) per restare sopra il badge "Powered by Netlify", obbligatorio sul piano gratuito. Con un piano a pagamento, senza badge, si può riportare a `bottom-5`.
+> **Badge "Powered by Netlify":** disattivato il 23/12/2026 in Netlify (Project configuration > General). Se ricompare, copre il pulsante WhatsApp: spegnerlo di nuovo, oppure alzare il pulsante a `bottom-[4.5rem]` in BaseLayout.
