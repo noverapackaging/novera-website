@@ -8,7 +8,7 @@ const SITE_URL = 'https://www.noverapackaging.com';
 
 export default defineConfig({
   site: SITE_URL,
-  integrations: [tailwind({ applyBaseStyles: false }), sitemap({ filter: (page) => !page.includes('/thanks/') })],
+  integrations: [tailwind({ applyBaseStyles: false }), sitemap({ filter: (page) => !page.includes('/thanks/') && !/\/(fr|it|es)\/usa\//.test(page) })],
   i18n: {
     defaultLocale: 'fr',
     locales: ['fr', 'en', 'it', 'es'],
@@ -21,5 +21,9 @@ export default defineConfig({
   // by server logic.
   redirects: {
     '/': '/fr/',
+    // The US page exists in English only
+    '/fr/usa': '/en/usa/',
+    '/it/usa': '/en/usa/',
+    '/es/usa': '/en/usa/',
   },
 });

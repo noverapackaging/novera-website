@@ -13,8 +13,9 @@ interface Props {
   site: any;
   footer: any;
   noindex?: boolean;
+  alternates?: boolean; // false for a single-language page
 }
-const { locale, path, seoTitle, seoDescription, site, footer, noindex = false } = Astro.props;
+const { locale, path, seoTitle, seoDescription, site, footer, noindex = false, alternates = true } = Astro.props;
 ---
 
 <!doctype html>
@@ -27,7 +28,7 @@ const { locale, path, seoTitle, seoDescription, site, footer, noindex = false } 
     <link rel="preload" href="/fonts/Manrope-Medium.woff2" as="font" type="font/woff2" crossorigin />
     {noindex && <meta name="robots" content="noindex" />}
 
-    <Seo title={seoTitle} description={seoDescription} locale={locale} path={path} />
+    <Seo title={seoTitle} description={seoDescription} locale={locale} path={path} alternates={alternates} />
     <meta name="generator" content={Astro.generator} />
   </head>
   <body class="font-body">

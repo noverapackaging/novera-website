@@ -1,0 +1,130 @@
+---
+// United States landing page, English only (not in the main menu).
+// Linked from US outreach messages. Texts live here because the page has
+// no FR/IT/ES version; /fr/usa/, /it/usa/ and /es/usa/ redirect here.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Closing from '../../components/Closing.astro';
+import { getPageContent } from '../../i18n/content';
+
+const lang = 'en';
+const site = await getPageContent(lang, 'site');
+const footer = await getPageContent(lang, 'footer');
+const usPhone = '+1 (305) 954-6828';
+const usWhatsapp = '13059546828';
+
+const reasons = [
+  {
+    title: 'European makers, one contact',
+    text: 'Bar tops and closures from Italy, glass from the best European glassworks. We know the factories and run the project for you, from the first sample to delivery at your distillery.',
+  },
+  {
+    title: 'Runs that fit a craft brand',
+    text: 'Standard references to start with no mould costs, then a shape or a head of your own when the brand is ready. Quantities are agreed per color and artwork, without forcing you into a full truckload.',
+  },
+  {
+    title: 'Samples before you commit',
+    text: 'You test real samples on your line and approve proofs before production. No surprises on fit, color or finish.',
+  },
+  {
+    title: 'Close to you',
+    text: 'A US phone line and WhatsApp, answers within 24 hours, visits in Florida and New York. We speak English, Spanish, French and Italian.',
+  },
+];
+
+const families = [
+  { title: 'Bar top stoppers', text: 'Wood, metal, glass or synthetic heads on natural or synthetic shanks. Standard designs or a custom head with your logo.' },
+  { title: 'Capsules', text: 'Heat shrink capsules for bar tops and corks, printed or plain, in your colors.' },
+  { title: 'Glass', text: 'Standard and premium spirits bottles from miniatures to one liter, and custom moulds for a shape that is yours alone.' },
+  { title: 'Decoration', text: 'Screen printing, hot foil and embossing on glass, matched with the closure so the bottle reads as one design.' },
+];
+
+const steps = [
+  { title: 'Brief', text: 'A call on your time zone: your spirit, your line, your volumes, your budget.' },
+  { title: 'Selection and samples', text: 'We shortlist the right makers and send samples to your distillery.' },
+  { title: 'Proofs', text: 'Technical drawings and pre-production proofs for your approval.' },
+  { title: 'Production in Europe', text: 'We follow production and quality with the factory.' },
+  { title: 'Delivery', text: 'We organize shipping to the United States and work with a licensed US customs broker. You get a realistic delivery date before you order.' },
+];
+---
+
+<BaseLayout
+  locale={lang}
+  path="usa/"
+  seoTitle="NOVERA · European closures and glass for American craft distillers"
+  seoDescription="Bar top stoppers, capsules and glass from Europe's best makers for American craft distilleries. One contact, samples first, US phone line."
+  site={site}
+  footer={footer}
+  alternates={false}
+>
+  <section class="bg-deep-eucalyptus text-warm-ivory">
+    <div class="wrap pb-14 pt-20 md:pb-20 md:pt-28">
+      <p class="font-display text-sm font-semibold uppercase tracking-[0.18em] text-sand">For American craft distillers</p>
+      <h1 class="title-xl mt-4 max-w-4xl">European closures and glass, chosen for your brand.</h1>
+      <p class="lead mt-6 max-w-2xl text-warm-ivory/80">
+        Bar tops, capsules and bottles from Italy and the best European makers. One contact, from the first sample to delivery at your distillery.
+      </p>
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+        <a href="/en/services/#contact" class="btn btn-ivory whitespace-nowrap">Request samples</a>
+        <a href={`tel:+13059546828`} class="btn btn-line-ivory whitespace-nowrap">Call {usPhone}</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap section grid gap-12 lg:grid-cols-12 lg:gap-10">
+      <h2 class="title-lg text-deep-eucalyptus lg:col-span-4">Why distillers work with us</h2>
+      <dl class="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
+        {
+          reasons.map((r) => (
+            <div>
+              <dt class="title-md text-deep-eucalyptus">{r.title}</dt>
+              <dd class="mt-2 leading-relaxed text-graphite/80">{r.text}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <section class="border-t border-sand">
+    <div class="wrap section grid gap-12 lg:grid-cols-12 lg:gap-10">
+      <h2 class="title-lg text-deep-eucalyptus lg:col-span-4">What we supply</h2>
+      <div class="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
+        {
+          families.map((f) => (
+            <div>
+              <h3 class="title-md text-deep-eucalyptus">{f.title}</h3>
+              <p class="mt-2 leading-relaxed text-graphite/80">{f.text}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-sand">
+    <div class="wrap section">
+      <h2 class="title-lg text-deep-eucalyptus">How it works</h2>
+      <ol class="mt-10 grid gap-8 md:grid-cols-5">
+        {
+          steps.map((s, i) => (
+            <li>
+              <span class="font-display text-sm font-semibold text-bronze">{String(i + 1).padStart(2, '0')}</span>
+              <h3 class="title-md mt-2 text-deep-eucalyptus">{s.title}</h3>
+              <p class="mt-2 leading-relaxed text-graphite/80">{s.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <Closing
+    locale={lang}
+    heading="Let's talk about your next bottle."
+    text={`Tell us about your spirit and your volumes. Call or WhatsApp ${usPhone}, or write to contact@noverapackaging.com.`}
+    ctaLabel="Request samples"
+    whatsappLabel={site.whatsappLabel}
+    whatsappNumber={usWhatsapp}
+  />
+</BaseLayout>
