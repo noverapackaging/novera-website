@@ -9,8 +9,8 @@
     "ctaHref": "/en/services/#contact",
     "image": "/images/hero-bottle.jpg",
     "imageAlt": "Glass bottle leaving the furnace, in the flames of the glassworks",
-    "secondaryCtaLabel": "Download our presentation (PDF, French)",
-    "secondaryCtaHref": "/docs/NOVERA_Presentation_FR.pdf"
+    "secondaryCtaLabel": "Download our presentation (PDF)",
+    "secondaryCtaHref": "/docs/NOVERA_Presentation_EN.pdf"
   },
   "whatWeDo": {
     "heading": "MATERIALS · DESIGN · SOLUTIONS",

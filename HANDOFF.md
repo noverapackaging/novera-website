@@ -156,7 +156,8 @@ Netlify fa il resto.
 - **Piè di pagina**: capitale 20 000 €, link a "À propos" e alle note legali.
 - **Pulsante WhatsApp** fisso in basso a destra (numero in `site.json`).
 - **Modulo contatti**: frase sulla privacy con link alla pagina legale.
-- **Presentazione** scaricabile: `public/docs/NOVERA_Presentation_FR.pdf`.
+- **Presentazione** scaricabile, una per lingua: `public/docs/NOVERA_Presentation_<FR|EN|IT|ES>.pdf`.
+  EN ha una pagina in più per gli Stati Uniti, ES una per l'America Latina. PowerPoint modificabili su iCloud, `08 Marketing/Présentations`.
 - Il pannello `/admin` (Decap) non è stato aggiornato per i nuovi campi: resta comunque non attivo.
 
 Decisioni del 22/12/2026: foto di Andrea inserita nella pagina "Chi siamo",

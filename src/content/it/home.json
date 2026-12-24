@@ -9,8 +9,8 @@
     "ctaHref": "/it/services/#contact",
     "image": "/images/hero-bottle.jpg",
     "imageAlt": "Bottiglia di vetro all'uscita dal forno, tra le fiamme della vetreria",
-    "secondaryCtaLabel": "Scarica la presentazione (PDF, in francese)",
-    "secondaryCtaHref": "/docs/NOVERA_Presentation_FR.pdf"
+    "secondaryCtaLabel": "Scarica la presentazione (PDF)",
+    "secondaryCtaHref": "/docs/NOVERA_Presentation_IT.pdf"
   },
   "whatWeDo": {
     "heading": "MATERIALS · DESIGN · SOLUTIONS",
