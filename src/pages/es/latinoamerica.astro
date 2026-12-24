@@ -1,0 +1,59 @@
+---
+// Latin America landing page (Mexico, Dominican Republic...), in the Spanish menu only.
+// Its English counterpart for the United States is /en/usa/.
+import MarketPage from '../../components/MarketPage.astro';
+
+const reasons = [
+  {
+    title: 'Fabricantes europeos, un solo contacto',
+    text: 'Tapones y cierres de Italia, vidrio de las mejores vidrieras europeas. Conocemos las fábricas y llevamos el proyecto por ti, de la primera muestra a la entrega.',
+  },
+  {
+    title: 'Series a la medida de tu marca',
+    text: 'Empiezas con modelos estándar, sin costos de molde. La forma o la cabeza propia llega cuando la marca está lista. Las cantidades se acuerdan por color y diseño.',
+  },
+  {
+    title: 'Muestras antes de comprometerte',
+    text: 'Ensayas muestras reales en tu línea y das el visto bueno antes de producir. Sin sorpresas de ajuste, color o acabado.',
+  },
+  {
+    title: 'Cerca de ti, en español',
+    text: 'Teléfono y WhatsApp con número de Estados Unidos, y respuesta en 24 horas. Hablamos español, inglés, francés e italiano.',
+  },
+];
+
+const families = [
+  { title: 'Tapones', text: 'Cabezas de madera, metal, vidrio o sintéticas, con vástago natural o sintético. Modelos estándar o una cabeza propia con tu logo.' },
+  { title: 'Cápsulas', text: 'Cápsulas termorretráctiles para tapones de cabeza y corchos, impresas o lisas, en tus colores.' },
+  { title: 'Vidrio', text: 'Botellas para destilados, estándar y premium, de la miniatura al litro, y moldes a medida para una forma solo tuya.' },
+  { title: 'Decoración', text: 'Serigrafía, dorado y grabado en el vidrio, combinados con el tapón para que la botella se lea como un solo diseño.' },
+];
+
+const steps = [
+  { title: 'Briefing', text: 'Una llamada en tu horario: tu destilado, tu línea, tus volúmenes, tu presupuesto.' },
+  { title: 'Selección y muestras', text: 'Elegimos los fabricantes adecuados y te enviamos muestras.' },
+  { title: 'Pruebas', text: 'Planos técnicos y pruebas de preproducción para tu aprobación.' },
+  { title: 'Producción en Europa', text: 'Seguimos la producción y la calidad con la fábrica.' },
+  { title: 'Entrega', text: 'Organizamos el envío desde Europa y nos coordinamos con tu agente de aduanas. Conoces un plazo realista antes de hacer el pedido.' },
+];
+---
+
+<MarketPage
+  locale="es"
+  path="latinoamerica/"
+  seoTitle="NOVERA · Tapones y vidrio europeos para destilerías de Latinoamérica"
+  seoDescription="Tapones, cápsulas y botellas de los mejores fabricantes europeos para ron, tequila y mezcal. México, República Dominicana y Latinoamérica."
+  eyebrow="México · República Dominicana · Latinoamérica"
+  heading="Tapones y vidrio europeos, elegidos para tu marca."
+  lead="Para ron, tequila, mezcal y otros destilados: tapones, cápsulas y botellas de Italia y de los mejores fabricantes europeos. Un solo contacto, de la primera muestra a la entrega."
+  ctaLabel="Pedir muestras"
+  callLabel="Llamar al +1 (305) 954-6828"
+  reasonsHeading="Por qué trabajar con nosotros"
+  familiesHeading="Qué suministramos"
+  stepsHeading="Cómo funciona"
+  closingHeading="Hablemos de tu próxima botella."
+  closingText="Cuéntanos sobre tu destilado y tus volúmenes. Llama o escribe por WhatsApp al +1 (305) 954-6828, o a contact@noverapackaging.com."
+  reasons={reasons}
+  families={families}
+  steps={steps}
+/>

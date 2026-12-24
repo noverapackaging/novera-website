@@ -3,6 +3,7 @@
   "nav": {
     "home": "Inicio",
     "services": "Servicios",
+    "market": { "label": "Latinoamérica", "href": "/es/latinoamerica/" },
     "contact": "Contacto",
     "about": "Quiénes somos",
     "legal": "Aviso legal y privacidad"

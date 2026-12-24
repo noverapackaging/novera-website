@@ -1,0 +1,114 @@
+---
+// Landing page for one market: /en/usa/ and /es/latinoamerica/.
+// The pages hold the texts, this component holds the layout.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Closing from './Closing.astro';
+import { getPageContent } from '../i18n/content';
+import type { Locale } from '../i18n/locales';
+
+interface Item { title: string; text: string }
+interface Props {
+  locale: Locale;
+  path: string;
+  seoTitle: string;
+  seoDescription: string;
+  eyebrow: string;
+  heading: string;
+  lead: string;
+  ctaLabel: string;
+  callLabel: string;
+  reasonsHeading: string;
+  reasons: Item[];
+  familiesHeading: string;
+  families: Item[];
+  stepsHeading: string;
+  steps: Item[];
+  closingHeading: string;
+  closingText: string;
+}
+const t = Astro.props;
+const site = await getPageContent(t.locale, 'site');
+const footer = await getPageContent(t.locale, 'footer');
+---
+
+<BaseLayout
+  locale={t.locale}
+  path={t.path}
+  seoTitle={t.seoTitle}
+  seoDescription={t.seoDescription}
+  site={site}
+  footer={footer}
+  alternates={false}
+>
+  <section class="bg-deep-eucalyptus text-warm-ivory">
+    <div class="wrap pb-14 pt-20 md:pb-20 md:pt-28">
+      <p class="font-display text-sm font-semibold uppercase tracking-[0.18em] text-sand">{t.eyebrow}</p>
+      <h1 class="title-xl mt-4 max-w-4xl">{t.heading}</h1>
+      <p class="lead mt-6 max-w-2xl text-warm-ivory/80">
+        {t.lead}
+      </p>
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+        <a href={`/${t.locale}/services/#contact`} class="btn btn-ivory whitespace-nowrap">{t.ctaLabel}</a>
+        <a href="tel:+13059546828" class="btn btn-line-ivory whitespace-nowrap">{t.callLabel}</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap section grid gap-12 lg:grid-cols-12 lg:gap-10">
+      <h2 class="title-lg text-deep-eucalyptus lg:col-span-4">{t.reasonsHeading}</h2>
+      <dl class="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
+        {
+          t.reasons.map((r) => (
+            <div>
+              <dt class="title-md text-deep-eucalyptus">{r.title}</dt>
+              <dd class="mt-2 leading-relaxed text-graphite/80">{r.text}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <section class="border-t border-sand">
+    <div class="wrap section grid gap-12 lg:grid-cols-12 lg:gap-10">
+      <h2 class="title-lg text-deep-eucalyptus lg:col-span-4">{t.familiesHeading}</h2>
+      <div class="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
+        {
+          t.families.map((f) => (
+            <div>
+              <h3 class="title-md text-deep-eucalyptus">{f.title}</h3>
+              <p class="mt-2 leading-relaxed text-graphite/80">{f.text}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-sand">
+    <div class="wrap section">
+      <h2 class="title-lg text-deep-eucalyptus">{t.stepsHeading}</h2>
+      <ol class="mt-10 grid gap-8 md:grid-cols-5">
+        {
+          t.steps.map((s, i) => (
+            <li>
+              <span class="font-display text-sm font-semibold text-bronze">{String(i + 1).padStart(2, '0')}</span>
+              <h3 class="title-md mt-2 text-deep-eucalyptus">{s.title}</h3>
+              <p class="mt-2 leading-relaxed text-graphite/80">{s.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <Closing
+    locale={t.locale}
+    heading={t.closingHeading}
+    text={t.closingText}
+    ctaLabel={t.ctaLabel}
+    whatsappLabel={site.whatsappLabel}
+    whatsappNumber={site.whatsappNumber}
+  />
+</BaseLayout>

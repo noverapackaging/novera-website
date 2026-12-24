@@ -21,9 +21,9 @@ export default defineConfig({
   // by server logic.
   redirects: {
     '/': '/fr/',
-    // The US page exists in English only
+    // Market pages: USA in English, Latin America in Spanish
     '/fr/usa': '/en/usa/',
     '/it/usa': '/en/usa/',
-    '/es/usa': '/en/usa/',
+    '/es/usa': '/es/latinoamerica/',
   },
 });

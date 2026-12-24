@@ -5,7 +5,7 @@ import type { Locale } from '../i18n/locales';
 interface Props {
   locale: Locale;
   siteName: string;
-  nav: { home: string; services: string; about: string; contact: string };
+  nav: { home: string; services: string; about: string; contact: string; market?: { label: string; href: string } };
   languageSwitcherLabel: string;
 }
 const { locale, siteName, nav, languageSwitcherLabel } = Astro.props;
@@ -13,6 +13,8 @@ const currentPath = Astro.url.pathname;
 const links = [
   { href: `/${locale}/`, label: nav.home },
   { href: `/${locale}/services/`, label: nav.services },
+  // Market page: English (USA) and Spanish (Latin America) menus only
+  ...(nav.market ? [nav.market] : []),
   { href: `/${locale}/about/`, label: nav.about },
 ];
 const isCurrent = (href: string) => currentPath.replace(/\/?$/, '/') === href;
@@ -25,7 +27,7 @@ const isCurrent = (href: string) => currentPath.replace(/\/?$/, '/') === href;
       <img src="/images/novera-wordmark.svg" alt={`${siteName} Packaging`} class="-ml-2 h-auto w-[132px] md:w-[148px]" width="148" height="48" />
     </a>
 
-    <nav aria-label="Menu" class="hidden items-center gap-9 font-display text-[0.9375rem] font-medium md:flex">
+    <nav aria-label="Menu" class="hidden items-center gap-9 font-display text-[0.9375rem] font-medium lg:flex">
       {
         links.map((l) => (
           <a
@@ -42,13 +44,13 @@ const isCurrent = (href: string) => currentPath.replace(/\/?$/, '/') === href;
       }
     </nav>
 
-    <div class="hidden items-center gap-6 md:flex">
+    <div class="hidden items-center gap-6 lg:flex">
       <LanguageSwitcher currentLocale={locale} currentPath={currentPath} label={languageSwitcherLabel} />
       <a href={`/${locale}/services/#contact`} class="btn btn-ivory !min-h-0 !px-5 !py-2.5 !text-sm">{nav.contact}</a>
     </div>
 
     {/* Mobile menu: native <details>, no script needed */}
-    <details class="group md:hidden">
+    <details class="group lg:hidden">
       <summary class="flex h-11 w-11 cursor-pointer list-none items-center justify-center [&::-webkit-details-marker]:hidden">
         <span class="sr-only">Menu</span>
         <svg viewBox="0 0 24 24" class="h-7 w-7 group-open:hidden" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" /></svg>

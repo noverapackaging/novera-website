@@ -3,6 +3,7 @@
   "nav": {
     "home": "Home",
     "services": "Services",
+    "market": { "label": "USA", "href": "/en/usa/" },
     "contact": "Contact",
     "about": "About",
     "legal": "Legal notice and privacy"

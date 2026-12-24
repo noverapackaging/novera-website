@@ -12,7 +12,7 @@ interface Props {
     legal: { line1: string; line2: string; line3: string };
     copyright: string;
   };
-  nav: { home: string; services: string; about: string; contact: string; legal: string };
+  nav: { home: string; services: string; about: string; contact: string; legal: string; market?: { label: string; href: string } };
 }
 const { locale, footer, nav } = Astro.props;
 const copyright = footer.copyright.replace('{year}', String(new Date().getFullYear()));
@@ -38,6 +38,7 @@ const copyright = footer.copyright.replace('{year}', String(new Date().getFullYe
     <nav aria-label="Pages" class="flex flex-col items-start gap-3 md:col-span-3">
       <a href={`/${locale}/`} class="hover:text-sand">{nav.home}</a>
       <a href={`/${locale}/services/`} class="hover:text-sand">{nav.services}</a>
+      {nav.market && <a href={nav.market.href} class="hover:text-sand">{nav.market.label}</a>}
       <a href={`/${locale}/about/`} class="hover:text-sand">{nav.about}</a>
       <a href={`/${locale}/services/#contact`} class="hover:text-sand">{nav.contact}</a>
     </nav>
